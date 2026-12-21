@@ -51,7 +51,8 @@
         "21",
         "22",
         "26",
-        "27"
+        "27",
+        "34"
       ]
     },
     {
@@ -65,7 +66,10 @@
         "06",
         "07",
         "19",
-        "28"
+        "28",
+        "29",
+        "30",
+        "33"
       ]
     },
     {
@@ -75,7 +79,8 @@
       "decision": "Aplica 09 antes del lanzamiento y 24 con la publicación autorizada.",
       "prompts": [
         "09",
-        "24"
+        "24",
+        "31"
       ]
     },
     {
@@ -84,7 +89,8 @@
       "question": "¿Qué indican el uso, el soporte y las métricas disponibles?",
       "decision": "Prioriza mantenimiento y mejoras medibles.",
       "prompts": [
-        "25"
+        "25",
+        "32"
       ]
     }
   ],
@@ -309,6 +315,42 @@
       "title": "SEO técnico y arquitectura de búsqueda",
       "text": "./texto/28-hws.txt",
       "anchor": "./#prompt-28"
+    },
+    {
+      "id": "29",
+      "title": "Regresión de navegación y estado",
+      "text": "./texto/29-regresion-navegacion-y-estado.txt",
+      "anchor": "./#prompt-29"
+    },
+    {
+      "id": "30",
+      "title": "Verificación de GA4 en DebugView",
+      "text": "./texto/30-ga4-debugview.txt",
+      "anchor": "./#prompt-30"
+    },
+    {
+      "id": "31",
+      "title": "Versión activa y prevención de regresiones",
+      "text": "./texto/31-version-activa-y-regresion.txt",
+      "anchor": "./#prompt-31"
+    },
+    {
+      "id": "32",
+      "title": "Traspaso entre asistentes",
+      "text": "./texto/32-traspaso-entre-asistentes.txt",
+      "anchor": "./#prompt-32"
+    },
+    {
+      "id": "33",
+      "title": "Rastreo y cobertura de búsqueda",
+      "text": "./texto/33-rastreo-y-cobertura-real.txt",
+      "anchor": "./#prompt-33"
+    },
+    {
+      "id": "34",
+      "title": "Condiciones y claridad del precio",
+      "text": "./texto/34-condiciones-y-claridad-del-precio.txt",
+      "anchor": "./#prompt-34"
     }
   ]
 }

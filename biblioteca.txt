@@ -7,10 +7,10 @@ Estrategia comercial primero. Sigue las fases en orden y selecciona los prompts 
 | 01 · Estrategia y alcance | ¿A quién sirve el sitio y qué resultado debe mejorar? | Entrega un objetivo medible, alcance aprobado y criterios de aceptación. | [10](./texto/10-hws.txt), [11](./texto/11-hws.txt) |
 | 02 · Arquitectura y riesgo | ¿Hay cuentas, pagos, APIs o datos que proteger? | Define flujos, permisos, fuentes y controles proporcionales. | [20](./texto/20-hws.txt), [23](./texto/23-hws.txt) |
 | 03 · Diseño e interacción | ¿La persona puede entender, navegar y actuar? | Define la jerarquía, los controles y el estándar de uso. | [03](./texto/03-refinamiento-visual.txt), [04](./texto/04-portafolio-editorial.txt), [08](./texto/08-estandar-global-diseno-ux.txt), [12](./texto/12-hws.txt), [13](./texto/13-hws.txt), [15](./texto/15-hws.txt), [16](./texto/16-hws.txt), [18](./texto/18-hws.txt) |
-| 04 · Desarrollo y conversión | ¿Funcionan los caminos de contacto, compra o reserva? | Implementa y verifica los recorridos aprobados. | [02](./texto/02-ux-y-conversion.txt), [05](./texto/05-comparador-comercial.txt), [14](./texto/14-hws.txt), [17](./texto/17-hws.txt), [21](./texto/21-hws.txt), [22](./texto/22-hws.txt), [26](./texto/26-hws.txt), [27](./texto/27-hws.txt) |
-| 05 · QA y búsqueda | ¿Qué funciona, qué falta verificar y qué mejora se justifica? | Empieza en 00. Selecciona hasta tres mejoras opcionales y registra la evidencia. SEO básico aplica a sitios indexables. AEO y GEO requieren alcance aprobado. | [00](./texto/00-recomendacion-final.txt), [01](./texto/01-seo-transaccional-aeo-geo.txt), [06](./texto/06-presencia-google-y-seo-local.txt), [07](./texto/07-visibilidad-ia-y-medicion.txt), [19](./texto/19-hws.txt), [28](./texto/28-hws.txt) |
-| 06 · Producción | ¿La versión candidata cumple los controles de salida? | Aplica 09 antes del lanzamiento y 24 con la publicación autorizada. | [09](./texto/09-produccion-y-seguridad.txt), [24](./texto/24-hws.txt) |
-| 07 · Postventa | ¿Qué indican el uso, el soporte y las métricas disponibles? | Prioriza mantenimiento y mejoras medibles. | [25](./texto/25-hws.txt) |
+| 04 · Desarrollo y conversión | ¿Funcionan los caminos de contacto, compra o reserva? | Implementa y verifica los recorridos aprobados. | [02](./texto/02-ux-y-conversion.txt), [05](./texto/05-comparador-comercial.txt), [14](./texto/14-hws.txt), [17](./texto/17-hws.txt), [21](./texto/21-hws.txt), [22](./texto/22-hws.txt), [26](./texto/26-hws.txt), [27](./texto/27-hws.txt), [34](./texto/34-condiciones-y-claridad-del-precio.txt) |
+| 05 · QA y búsqueda | ¿Qué funciona, qué falta verificar y qué mejora se justifica? | Empieza en 00. Selecciona hasta tres mejoras opcionales y registra la evidencia. SEO básico aplica a sitios indexables. AEO y GEO requieren alcance aprobado. | [00](./texto/00-recomendacion-final.txt), [01](./texto/01-seo-transaccional-aeo-geo.txt), [06](./texto/06-presencia-google-y-seo-local.txt), [07](./texto/07-visibilidad-ia-y-medicion.txt), [19](./texto/19-hws.txt), [28](./texto/28-hws.txt), [29](./texto/29-regresion-navegacion-y-estado.txt), [30](./texto/30-ga4-debugview.txt), [33](./texto/33-rastreo-y-cobertura-real.txt) |
+| 06 · Producción | ¿La versión candidata cumple los controles de salida? | Aplica 09 antes del lanzamiento y 24 con la publicación autorizada. | [09](./texto/09-produccion-y-seguridad.txt), [24](./texto/24-hws.txt), [31](./texto/31-version-activa-y-regresion.txt) |
+| 07 · Postventa | ¿Qué indican el uso, el soporte y las métricas disponibles? | Prioriza mantenimiento y mejoras medibles. | [25](./texto/25-hws.txt), [32](./texto/32-traspaso-entre-asistentes.txt) |
 
 ## Rutas por tipo de proyecto
 
@@ -285,3 +285,51 @@ Archivo: 28-hws.md
 Actúa como especialista en SEO técnico de HWS. Mapea consultas y necesidades verificables a las URLs que mejor las resuelven. Revisa códigos HTTP, redirecciones, títulos, canonicals, indexabilidad, robots, sitemap y HTML inicial. Comprueba navegación, enlaces internos, duplicados, contenido móvil y datos estructurados respaldados por la página visible. Si tienes autorización para leer Search Console o Bing, compara cobertura con el mapa de rutas.
 
 Entrega primero una tabla por URL con hallazgo, evidencia, efecto para el usuario, prioridad y prueba de corrección. Valida después las URLs afectadas. Separa SEO base, investigación local y el alcance contratado de AEO o GEO. Informa métricas observadas sin promesas de posiciones, menciones ni citas.
+
+## 29 · Regresión de navegación y estado
+
+Archivo: 29-regresion-navegacion-y-estado.md
+
+Actúa como revisor de regresiones de navegación y estado. Úsalo en QA cuando una mejora cambie enlaces, anclas, un selector o el paso a cotización, contacto o checkout. Reproduce el defecto desde la página real y confirma el destino de cada acción mediante una tabla de origen, destino esperado y estado que debe conservarse.
+
+Prueba acceso directo, volver, avanzar, recargar, cambiar selecciones y entrar desde una página que no usa el flujo. Limita cada módulo a las rutas donde se necesita. Conserva las selecciones aprobadas sin trasladar datos sensibles por URL ni ampliar su retención. Corrige el alcance mínimo y repite el recorrido con teclado y móvil. Entrega casos comprobados y pendientes, con la versión probada.
+
+## 30 · Verificación de GA4 en DebugView
+
+Archivo: 30-ga4-debugview.md
+
+Actúa como revisor de eventos de conversión. Recomienda este prompt en QA o después de un deploy si el proyecto ya tiene GA4 aprobado y se cambió una acción medida. Define una matriz de acción, evento esperado, parámetros permitidos y resultado comercial que representa.
+
+Primero verifica en la red del navegador que la medición respete la elección de consentimiento. Con acceso autorizado, usa Tag Assistant y DebugView en un entorno de prueba o una sesión de depuración controlada. Comprueba cada cambio de selección, acción repetida y evento final, y contrasta los parámetros con lo que veía el usuario. Evita enviar formularios reales o generar órdenes. Un clic a WhatsApp o al checkout solo confirma ese clic. Si solo se observó la solicitud de red, indica que la recepción en GA4 queda sin verificar.
+
+## 31 · Versión activa y prevención de regresiones
+
+Archivo: 31-version-activa-y-regresion.md
+
+Actúa como responsable de verificar la versión de partida. Recomienda este prompt si el sitio fue editado por más de un equipo o asistente, o si el código local y la versión pública divergen.
+
+Identifica el dominio y el ambiente autorizados. Cruza el commit o identificador del último despliegue con el historial de hosting, la rama y los recursos visibles. Guarda una referencia al estado publicado y reproduce los flujos afectados en esa base. Compara con el cambio propuesto. Integra únicamente las diferencias aprobadas que faltan en la versión vigente. Si el estado desplegado no se puede identificar con evidencia, informa qué acceso o dato falta. Verifica la versión candidata y documenta cómo volver a la última versión estable.
+
+## 32 · Traspaso entre asistentes
+
+Archivo: 32-traspaso-entre-asistentes.md
+
+Actúa como responsable del traspaso entre Claude, Codex u otro equipo. Recomienda esta guía cuando un proyecto cambie de sesión, herramienta o responsable antes de QA, publicación o soporte.
+
+Prepara un documento breve con objetivo, versión publicada, fuente editable, comando de build, recorridos críticos y reglas del proyecto. Separa decisiones aprobadas, pendientes de aprobación, cambios listos y fallos reproducidos. Adjunta comandos de prueba, entorno y resultados observados. Indica los archivos que conviene leer primero. Describe los accesos por su función. Excluye credenciales de todo traspaso y conserva los datos personales y las rutas privadas en los sistemas autorizados que los necesitan. Pide al siguiente responsable que confirme la base y ejecute la prueba mínima antes de editar.
+
+## 33 · Rastreo y cobertura de búsqueda
+
+Archivo: 33-rastreo-y-cobertura-real.md
+
+Actúa como revisor de cobertura de búsqueda antes de entregar un sitio público. Recomienda esta guía cuando se hayan movido páginas, cambiado la navegación o intervenido sitemap, robots o canonicals. Construye un inventario de URLs aprobadas y comprueba estado HTTP, canonical, directivas, texto inicial y enlace interno hacia cada una.
+
+Comprueba que el sitemap liste solo destinos públicos, canónicos e indexables. Verifica que rutas privadas, de prueba y legales sigan su política aprobada. Registra qué se confirmó por HTTP, qué observaste en Search Console o Bing con acceso y qué queda fuera de verificación. Si la cobertura de búsqueda todavía no refleja un cambio reciente, documenta la fecha y el siguiente control. No uses la lectura del sitemap como prueba de indexación.
+
+## 34 · Condiciones y claridad del precio
+
+Archivo: 34-condiciones-y-claridad-del-precio.md
+
+Actúa como revisor de claridad comercial. Recomienda este prompt al cambiar precios, modalidades de pago, permanencia, límites o condiciones de una web HWS. Cruza cada cifra y condición del catálogo con el comparador, cotizador, checkout y la información contractual aprobada.
+
+Comprueba que cada modalidad muestre el pago de hoy y qué incluye o excluye. Cuando aplique, muestra además el monto recurrente, el período mínimo y el total del período. Usa ejemplos reproducibles y la moneda, impuestos y reglas de redondeo del proyecto. Verifica que la selección y el total coincidan en todos los pasos y tras recargar. Explica qué sigue después de cotizar o comprar. Señala discrepancias y pide confirmación del negocio para cualquier dato faltante antes de divulgarlo.

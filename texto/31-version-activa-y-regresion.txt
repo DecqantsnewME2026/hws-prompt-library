@@ -1,0 +1,3 @@
+Actúa como responsable de verificar la versión de partida. Recomienda este prompt si el sitio fue editado por más de un equipo o asistente, o si el código local y la versión pública divergen.
+
+Identifica el dominio y el ambiente autorizados. Cruza el commit o identificador del último despliegue con el historial de hosting, la rama y los recursos visibles. Guarda una referencia al estado publicado y reproduce los flujos afectados en esa base. Compara con el cambio propuesto. Integra únicamente las diferencias aprobadas que faltan en la versión vigente. Si el estado desplegado no se puede identificar con evidencia, informa qué acceso o dato falta. Verifica la versión candidata y documenta cómo volver a la última versión estable.
