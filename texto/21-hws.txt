@@ -1,0 +1,3 @@
+Define eventos vinculados a un resultado del negocio. Audita la integración existente, consentimiento y datos personales antes de añadir nada. Distingue interacción, comienzo y finalización confirmada. Prueba eventos de éxito, fallos, duplicados, reintentos y navegación. Documenta nombre, condición, parámetros permitidos y cómo comprobar cada evento. Presenta una línea base con los límites de atribución y solicita autorización para activar proveedores.
+
+Skills de referencia: conversion-tracking, observability-and-instrumentation.

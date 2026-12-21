@@ -1,0 +1,3 @@
+Para proyectos con cuentas o APIs, describe activos, roles, recursos y límites de confianza. Revisa permisos en el servidor y el acceso de cada rol a sus propios datos. Aplica validación, minimización, límites, gestión de secretos y recuperación proporcional al riesgo. Usa casos funcionales autorizados con datos de prueba. Registra controles implementados, evidencia y pendientes sin divulgar secretos ni información personal.
+
+Skills de referencia: security-threat-model, api-and-interface-design.

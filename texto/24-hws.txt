@@ -1,0 +1,3 @@
+Antes de publicar, consulta el informe de producción y verifica el build exacto que saldrá. Confirma dominio, versión, rutas, políticas de indexación y recuperación. Ejecuta el despliegue autorizado. Después verifica HTTP y HTTPS, entrada principal, recursos, flujos críticos, metadatos, sitemap y medición cuando aplique. Registra la URL, la versión, el entorno y los resultados observados. Si hay un fallo crítico, informa el bloqueo y aplica el plan autorizado de recuperación.
+
+Skills de referencia: checklist-publicacion, launch-gate.

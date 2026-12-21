@@ -1,0 +1,3 @@
+Audita las acciones primarias, secundarias, de apoyo y destructivas por pantalla. Conserva el estilo aprobado y la semántica nativa. Si no hay una decisión, ofrece dos o tres estilos aplicables y explica su uso. Diseña foco visible, objetivos táctiles, confirmaciones irreversibles, estados con texto y respuesta a movimiento reducido. Mantén textos, destinos y eventos. Verifica ratón, teclado, tacto, carga, error y reintento. Aplica idempotencia cuando la acción tenga consecuencias.
+
+Skills de referencia: premium-buttons, ui-ux-fundamentals.

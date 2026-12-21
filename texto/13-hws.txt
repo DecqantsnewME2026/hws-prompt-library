@@ -1,0 +1,3 @@
+Evalúa componentes candidatos por utilidad, conversión, encaje sectorial, accesibilidad, rendimiento, esfuerzo y mantenimiento. Usa el catálogo disponible en tu entorno como referencia. Recomienda de tres a cinco solo si justifican su costo y vincula cada opción con un problema y un criterio medible. Presenta la lista antes de construir. Usa datos y confirmaciones reales, una alternativa accesible y una estrategia de mantenimiento.
+
+Skills de referencia: sections-premium, s-tier-frontend.

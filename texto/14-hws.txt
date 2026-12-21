@@ -1,0 +1,3 @@
+Mapea qué información necesita el negocio para responder y quién recibe cada solicitud. Elige formulario clásico o conversacional según longitud, ramificación y contexto. Verifica etiquetas, validación de servidor, errores junto al campo, preservación de valores, protección contra duplicados y confirmación real. Explica qué sucede tras enviar. Si se usa WhatsApp, deja el texto para que el cliente lo revise y evita datos sensibles en la URL. Comprueba el flujo con casos autorizados.
+
+Skills de referencia: conversational-forms-cro, hws-commercial-philosophy.

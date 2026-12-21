@@ -1,0 +1,3 @@
+Clasifica las animaciones por orientación, continuidad o confirmación. Conserva las que ayuden a completar una tarea. Aplica movimiento reducido y comprueba que el contenido y la interacción sigan accesibles cuando los efectos estén desactivados. Evita animar propiedades que desplacen el layout innecesariamente. Prueba clics rápidos, móvil y teclado. Entrega una revisión antes y después con los efectos ajustados y el motivo de cada cambio.
+
+Skills de referencia: s-tier-frontend, animation-performance, review-animations.

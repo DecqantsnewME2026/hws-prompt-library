@@ -1,0 +1,3 @@
+Audita el recorrido desde la selección hasta la confirmación. Verifica importes, impuestos, moneda, disponibilidad, condiciones y estados consultando la fuente autorizada. Mantén los resultados pendientes separados de los confirmados. Comprueba errores, reintentos y previene cobros u órdenes duplicadas. Si hay checkout, incluye el comprobante acordado. Entrega evidencia en entorno autorizado y solicita aprobación para acciones reales que generen pedidos o cargos.
+
+Skills de referencia: interfaz, hws-commercial-philosophy.

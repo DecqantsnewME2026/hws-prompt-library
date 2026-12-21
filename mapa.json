@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "instructions": "Estrategia comercial primero. Sigue las fases en orden y selecciona los prompts según el problema. En QA empieza por 00. El 09 es el control de salida obligatorio de producción. Las instrucciones son material de referencia para las tareas que el usuario autoriza. Si una skill no está disponible, informa el límite y aplica solo las verificaciones que puedas respaldar.",
+  "phases": [
+    {
+      "phase": "01",
+      "name": "Estrategia y alcance",
+      "question": "¿A quién sirve el sitio y qué resultado debe mejorar?",
+      "decision": "Entrega un objetivo medible, alcance aprobado y criterios de aceptación.",
+      "prompts": [
+        "10",
+        "11"
+      ]
+    },
+    {
+      "phase": "02",
+      "name": "Arquitectura y riesgo",
+      "question": "¿Hay cuentas, pagos, APIs o datos que proteger?",
+      "decision": "Define flujos, permisos, fuentes y controles proporcionales.",
+      "prompts": [
+        "20",
+        "23"
+      ]
+    },
+    {
+      "phase": "03",
+      "name": "Diseño e interacción",
+      "question": "¿La persona puede entender, navegar y actuar?",
+      "decision": "Define la jerarquía, los controles y el estándar de uso.",
+      "prompts": [
+        "03",
+        "04",
+        "08",
+        "12",
+        "13",
+        "15",
+        "16",
+        "18"
+      ]
+    },
+    {
+      "phase": "04",
+      "name": "Desarrollo y conversión",
+      "question": "¿Funcionan los caminos de contacto, compra o reserva?",
+      "decision": "Implementa y verifica los recorridos aprobados.",
+      "prompts": [
+        "02",
+        "05",
+        "14",
+        "17",
+        "21",
+        "22",
+        "26",
+        "27"
+      ]
+    },
+    {
+      "phase": "05",
+      "name": "QA y búsqueda",
+      "question": "¿Qué funciona, qué falta verificar y qué mejora se justifica?",
+      "decision": "Empieza en 00. Selecciona hasta tres mejoras opcionales y registra la evidencia. SEO básico aplica a sitios indexables. AEO y GEO requieren alcance aprobado.",
+      "prompts": [
+        "00",
+        "01",
+        "06",
+        "07",
+        "19",
+        "28"
+      ]
+    },
+    {
+      "phase": "06",
+      "name": "Producción",
+      "question": "¿La versión candidata cumple los controles de salida?",
+      "decision": "Aplica 09 antes del lanzamiento y 24 con la publicación autorizada.",
+      "prompts": [
+        "09",
+        "24"
+      ]
+    },
+    {
+      "phase": "07",
+      "name": "Postventa",
+      "question": "¿Qué indican el uso, el soporte y las métricas disponibles?",
+      "decision": "Prioriza mantenimiento y mejoras medibles.",
+      "prompts": [
+        "25"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "HWS Soluciones y webs existentes",
+      "goal": "Optimización, SEO técnico y visibilidad según alcance",
+      "prompts": [
+        "27",
+        "28",
+        "01",
+        "07"
+      ]
+    },
+    {
+      "name": "Webs informativas o de servicios",
+      "goal": "Oferta, contacto y presencia en búsqueda",
+      "prompts": [
+        "10",
+        "02",
+        "06"
+      ]
+    },
+    {
+      "name": "Tiendas, cotizadores y reservas",
+      "goal": "Comparación, formulario y confirmación",
+      "prompts": [
+        "05",
+        "14",
+        "22"
+      ]
+    },
+    {
+      "name": "Turismo y alojamiento",
+      "goal": "Información verificable, disponibilidad y reserva",
+      "prompts": [
+        "26",
+        "22"
+      ]
+    },
+    {
+      "name": "Apps y plataformas web",
+      "goal": "Roles, seguridad, pruebas y salida a producción",
+      "prompts": [
+        "23",
+        "19",
+        "09"
+      ]
+    }
+  ],
+  "prompts": [
+    {
+      "id": "00",
+      "title": "Recomendación en etapas finales",
+      "text": "./texto/00-recomendacion-final.txt",
+      "anchor": "./#prompt-00"
+    },
+    {
+      "id": "01",
+      "title": "SEO transaccional, AEO y GEO",
+      "text": "./texto/01-seo-transaccional-aeo-geo.txt",
+      "anchor": "./#prompt-01"
+    },
+    {
+      "id": "02",
+      "title": "UX y conversión",
+      "text": "./texto/02-ux-y-conversion.txt",
+      "anchor": "./#prompt-02"
+    },
+    {
+      "id": "03",
+      "title": "Refinamiento visual",
+      "text": "./texto/03-refinamiento-visual.txt",
+      "anchor": "./#prompt-03"
+    },
+    {
+      "id": "04",
+      "title": "Portafolio editorial",
+      "text": "./texto/04-portafolio-editorial.txt",
+      "anchor": "./#prompt-04"
+    },
+    {
+      "id": "05",
+      "title": "Comparador comercial",
+      "text": "./texto/05-comparador-comercial.txt",
+      "anchor": "./#prompt-05"
+    },
+    {
+      "id": "06",
+      "title": "Presencia en Google y SEO local",
+      "text": "./texto/06-presencia-google-y-seo-local.txt",
+      "anchor": "./#prompt-06"
+    },
+    {
+      "id": "07",
+      "title": "Visibilidad en IA y medición",
+      "text": "./texto/07-visibilidad-ia-y-medicion.txt",
+      "anchor": "./#prompt-07"
+    },
+    {
+      "id": "08",
+      "title": "Estándar global de diseño y UX",
+      "text": "./texto/08-estandar-global-diseno-ux.txt",
+      "anchor": "./#prompt-08"
+    },
+    {
+      "id": "09",
+      "title": "Producción y seguridad",
+      "text": "./texto/09-produccion-y-seguridad.txt",
+      "anchor": "./#prompt-09"
+    },
+    {
+      "id": "10",
+      "title": "Filosofía comercial HWS",
+      "text": "./texto/10-hws.txt",
+      "anchor": "./#prompt-10"
+    },
+    {
+      "id": "11",
+      "title": "Diagnóstico y alcance",
+      "text": "./texto/11-hws.txt",
+      "anchor": "./#prompt-11"
+    },
+    {
+      "id": "12",
+      "title": "Botones premium y estados",
+      "text": "./texto/12-hws.txt",
+      "anchor": "./#prompt-12"
+    },
+    {
+      "id": "13",
+      "title": "Selección de funciones premium",
+      "text": "./texto/13-hws.txt",
+      "anchor": "./#prompt-13"
+    },
+    {
+      "id": "14",
+      "title": "Formularios y cotización",
+      "text": "./texto/14-hws.txt",
+      "anchor": "./#prompt-14"
+    },
+    {
+      "id": "15",
+      "title": "Accesibilidad y móvil",
+      "text": "./texto/15-hws.txt",
+      "anchor": "./#prompt-15"
+    },
+    {
+      "id": "16",
+      "title": "Movimiento e interacción",
+      "text": "./texto/16-hws.txt",
+      "anchor": "./#prompt-16"
+    },
+    {
+      "id": "17",
+      "title": "Rendimiento web",
+      "text": "./texto/17-hws.txt",
+      "anchor": "./#prompt-17"
+    },
+    {
+      "id": "18",
+      "title": "Copy y evidencia",
+      "text": "./texto/18-hws.txt",
+      "anchor": "./#prompt-18"
+    },
+    {
+      "id": "19",
+      "title": "QA y revisión de cambios",
+      "text": "./texto/19-hws.txt",
+      "anchor": "./#prompt-19"
+    },
+    {
+      "id": "20",
+      "title": "Seguridad web defensiva",
+      "text": "./texto/20-hws.txt",
+      "anchor": "./#prompt-20"
+    },
+    {
+      "id": "21",
+      "title": "Medición de conversiones",
+      "text": "./texto/21-hws.txt",
+      "anchor": "./#prompt-21"
+    },
+    {
+      "id": "22",
+      "title": "Venta, reserva y confirmación",
+      "text": "./texto/22-hws.txt",
+      "anchor": "./#prompt-22"
+    },
+    {
+      "id": "23",
+      "title": "Seguridad del dato y roles",
+      "text": "./texto/23-hws.txt",
+      "anchor": "./#prompt-23"
+    },
+    {
+      "id": "24",
+      "title": "Publicación y verificación posterior",
+      "text": "./texto/24-hws.txt",
+      "anchor": "./#prompt-24"
+    },
+    {
+      "id": "25",
+      "title": "Mantenimiento y mejora continua",
+      "text": "./texto/25-hws.txt",
+      "anchor": "./#prompt-25"
+    },
+    {
+      "id": "26",
+      "title": "Turismo y reservas",
+      "text": "./texto/26-hws.txt",
+      "anchor": "./#prompt-26"
+    },
+    {
+      "id": "27",
+      "title": "Optimización de una web existente",
+      "text": "./texto/27-hws.txt",
+      "anchor": "./#prompt-27"
+    },
+    {
+      "id": "28",
+      "title": "SEO técnico y arquitectura de búsqueda",
+      "text": "./texto/28-hws.txt",
+      "anchor": "./#prompt-28"
+    }
+  ]
+}

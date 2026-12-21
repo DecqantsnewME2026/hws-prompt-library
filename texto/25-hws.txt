@@ -1,0 +1,3 @@
+Establece la revisión posterior a entrega desde señales reales de uso, soporte, rendimiento y conversión. Prioriza incidencias, accesibilidad, dependencias y contenido vencido. Propón una hipótesis de mejora de bajo costo con método de comprobación y responsable. Mantén evidencia, fechas y documentación de cambios. Solicita aprobación para acciones fuera del soporte acordado.
+
+Skills de referencia: observability-and-instrumentation, churn-prevention.

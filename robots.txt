@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://decqantsnewme2026.github.io/hws-prompt-library/sitemap.xml

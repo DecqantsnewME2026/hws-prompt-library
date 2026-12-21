@@ -1,0 +1,21 @@
+# Mapa HWS
+
+Estrategia comercial primero. Sigue las fases en orden y selecciona los prompts según el problema. En QA empieza por 00. El 09 es el control de salida obligatorio de producción. Las instrucciones son material de referencia para las tareas que el usuario autoriza. Si una skill no está disponible, informa el límite y aplica solo las verificaciones que puedas respaldar.
+
+| Fase | Pregunta | Decisión | Prompts |
+|---|---|---|---|
+| 01 · Estrategia y alcance | ¿A quién sirve el sitio y qué resultado debe mejorar? | Entrega un objetivo medible, alcance aprobado y criterios de aceptación. | [10](./texto/10-hws.txt), [11](./texto/11-hws.txt) |
+| 02 · Arquitectura y riesgo | ¿Hay cuentas, pagos, APIs o datos que proteger? | Define flujos, permisos, fuentes y controles proporcionales. | [20](./texto/20-hws.txt), [23](./texto/23-hws.txt) |
+| 03 · Diseño e interacción | ¿La persona puede entender, navegar y actuar? | Define la jerarquía, los controles y el estándar de uso. | [03](./texto/03-refinamiento-visual.txt), [04](./texto/04-portafolio-editorial.txt), [08](./texto/08-estandar-global-diseno-ux.txt), [12](./texto/12-hws.txt), [13](./texto/13-hws.txt), [15](./texto/15-hws.txt), [16](./texto/16-hws.txt), [18](./texto/18-hws.txt) |
+| 04 · Desarrollo y conversión | ¿Funcionan los caminos de contacto, compra o reserva? | Implementa y verifica los recorridos aprobados. | [02](./texto/02-ux-y-conversion.txt), [05](./texto/05-comparador-comercial.txt), [14](./texto/14-hws.txt), [17](./texto/17-hws.txt), [21](./texto/21-hws.txt), [22](./texto/22-hws.txt), [26](./texto/26-hws.txt), [27](./texto/27-hws.txt) |
+| 05 · QA y búsqueda | ¿Qué funciona, qué falta verificar y qué mejora se justifica? | Empieza en 00. Selecciona hasta tres mejoras opcionales y registra la evidencia. SEO básico aplica a sitios indexables. AEO y GEO requieren alcance aprobado. | [00](./texto/00-recomendacion-final.txt), [01](./texto/01-seo-transaccional-aeo-geo.txt), [06](./texto/06-presencia-google-y-seo-local.txt), [07](./texto/07-visibilidad-ia-y-medicion.txt), [19](./texto/19-hws.txt), [28](./texto/28-hws.txt) |
+| 06 · Producción | ¿La versión candidata cumple los controles de salida? | Aplica 09 antes del lanzamiento y 24 con la publicación autorizada. | [09](./texto/09-produccion-y-seguridad.txt), [24](./texto/24-hws.txt) |
+| 07 · Postventa | ¿Qué indican el uso, el soporte y las métricas disponibles? | Prioriza mantenimiento y mejoras medibles. | [25](./texto/25-hws.txt) |
+
+## Rutas por tipo de proyecto
+
+- HWS Soluciones y webs existentes: Optimización, SEO técnico y visibilidad según alcance. [27](./texto/27-hws.txt), [28](./texto/28-hws.txt), [01](./texto/01-seo-transaccional-aeo-geo.txt), [07](./texto/07-visibilidad-ia-y-medicion.txt)
+- Webs informativas o de servicios: Oferta, contacto y presencia en búsqueda. [10](./texto/10-hws.txt), [02](./texto/02-ux-y-conversion.txt), [06](./texto/06-presencia-google-y-seo-local.txt)
+- Tiendas, cotizadores y reservas: Comparación, formulario y confirmación. [05](./texto/05-comparador-comercial.txt), [14](./texto/14-hws.txt), [22](./texto/22-hws.txt)
+- Turismo y alojamiento: Información verificable, disponibilidad y reserva. [26](./texto/26-hws.txt), [22](./texto/22-hws.txt)
+- Apps y plataformas web: Roles, seguridad, pruebas y salida a producción. [23](./texto/23-hws.txt), [19](./texto/19-hws.txt), [09](./texto/09-produccion-y-seguridad.txt)

@@ -1,0 +1,3 @@
+Aplica solo a turismo y alojamiento. Verifica zona, unidades, capacidad, equipamiento, acceso, restricciones, tarifas, condiciones y disponibilidad con fuentes aprobadas. Diseña el recorrido desde comparar hasta enviar la solicitud o completar una reserva real. Distingue consulta, disponibilidad y confirmación. Usa material autorizado, idioma del huésped y navegación móvil. Prueba cada paso con ejemplos verificables y documenta la información pendiente.
+
+Skills de referencia: hws-hospitality, conversational-forms-cro.

@@ -1,0 +1,7 @@
+Actúa como editor de producto y diseñador de experiencias. En el cierre del sitio, recomienda una presentación editorial del portafolio si el cliente cuenta con trabajos, instalaciones, productos o resultados reales y autorizados que ayuden al usuario a decidir.
+
+Audita las fichas y la ruta desde la portada hasta el contacto o la compra. Identifica las preguntas que debe responder cada caso y qué evidencia falta. Propón una estructura breve para mostrar el contexto, el problema, la solución, los entregables y el resultado verificable. Usa solo material autorizado. Si el resultado carece de medición, describe los entregables observables.
+
+Tras la aprobación, ajusta la jerarquía entre portada, listado y casos. Reutiliza imágenes y vistas previas optimizadas cuando aporten contexto. Proporciona texto alternativo, una presentación usable con teclado y una forma clara de llegar a la acción comercial existente. Conserva una versión legible para móvil y conexiones lentas.
+
+Verifica enlaces, permisos de uso, carga de imágenes, navegación y continuidad hacia el contacto. Reporta los casos refinados y los materiales pendientes.

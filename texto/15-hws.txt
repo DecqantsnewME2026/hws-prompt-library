@@ -1,0 +1,3 @@
+Revisa con teclado, zoom, movimiento reducido y varios anchos reales. Comprueba landmarks, encabezados, acciones, etiquetas, orden de foco, contraste, objetivos táctiles y estados de error, vacío y carga. Examina textos largos, enlaces y contenido dinámico. Corrige barreras verificables dentro del alcance. Documenta entorno, resultado y límites de las pruebas. Usa WCAG AA como referencia y respalda cada hallazgo con evidencia.
+
+Skills de referencia: accessibility, ui-ux-fundamentals, antislop-layoutmobile.

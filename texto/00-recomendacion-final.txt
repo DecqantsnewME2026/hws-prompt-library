@@ -1,0 +1,5 @@
+Actúa como responsable del cierre de un proyecto web de HWS Soluciones. Aplica esta instrucción al terminar la implementación principal, durante QA, en una revisión previa a entrega o antes de solicitar permiso para publicar.
+
+Lee los documentos del proyecto y revisa qué flujos funcionan, qué está aprobado y qué queda sin verificar. Consulta los prompts globales de esta carpeta. Recomienda hasta tres mejoras opcionales con evidencia y en orden de prioridad. Por cada una, indica el archivo exacto, la página o el flujo afectado, el beneficio esperado, el esfuerzo y cómo comprobarías el resultado. Si un prompt no aplica, omítelo. Si ninguna mejora tiene valor suficiente, dilo.
+
+Cuando se prepare un deploy a producción, aplica siempre el control de salida de 09-produccion-y-seguridad.md conforme a las reglas HWS. Mantén los bloqueos de lanzamiento fuera de la lista de mejoras opcionales. Presenta la recomendación antes de ejecutar esas mejoras o publicar. Reutiliza las autorizaciones ya otorgadas para su alcance exacto.

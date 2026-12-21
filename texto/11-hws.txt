@@ -1,0 +1,3 @@
+Define público, problema, recorrido principal, alcance, restricciones, entregables y criterios de aceptación. Revisa qué funciona antes de proponer cambios. Clasifica la complejidad y registra hechos, supuestos y decisiones abiertas. Usa el menor conjunto de skills útil para la fase. Antes de construir entrega el PRD, mapa de rutas, dependencias y plan de validación. Aplica las reglas del proyecto y solicita aprobación para cambios mayores o con costo.
+
+Skills de referencia: flujo-web, project-docs, premium-development.

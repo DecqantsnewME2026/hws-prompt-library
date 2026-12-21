@@ -1,0 +1,3 @@
+Establece una línea base con herramientas y condiciones documentadas. Revisa LCP, INP y CLS con datos de campo si existen, y distingue las mediciones de laboratorio. Prioriza imágenes, fuentes, scripts, respuesta del servidor y estabilidad visual según el cuello de botella demostrado. Haz cambios incrementales. Vuelve a medir en las mismas condiciones, comprueba los flujos críticos y comunica qué mejoró y qué queda sin medir.
+
+Skills de referencia: core-web-vitals, web-perf.

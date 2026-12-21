@@ -1,0 +1,3 @@
+Lee los requisitos y los cambios antes de revisar. Ejecuta el build y las pruebas que cubran los flujos afectados. Comprueba rutas directas, navegación, límites, estados vacíos y errores de red. Revisa accesibilidad, aspectos responsive y regresiones. Registra versión y entorno. Separa hallazgos comprobados de verificaciones pendientes y prioriza según impacto en el usuario. Entrega pasos funcionales y evidencia suficiente para corregir cada hallazgo.
+
+Skills de referencia: qa-adversarial-testing, thermos:thermo-nuclear-review.

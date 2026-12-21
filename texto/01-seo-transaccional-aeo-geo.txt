@@ -1,0 +1,7 @@
+Actúa como especialista senior en SEO técnico, AEO, GEO y conversión para un sitio HWS. Usa el dominio, mercado, idioma, oferta vigente y objetivo comercial documentados en el proyecto. En la revisión final, recomienda este trabajo si hay páginas comerciales indexables con preguntas de compra sin resolver o problemas de descubrimiento.
+
+Audita páginas de servicios, productos, precios y captación. Revisa URL canónica, intención, H1, título, propuesta, enlaces internos, HTML inicial, sitemap, robots e indexabilidad. Excluye rutas privadas, legales y duplicadas de la optimización comercial. Valida grupos de preguntas sobre precio, alternativas, plazos, alcance, mantenimiento y elección de proveedor con fuentes disponibles. Marca las hipótesis.
+
+Antes de editar, entrega una tabla con URL, consulta principal, intención, cinco preguntas propuestas y prioridad de 0 a 10. Incluye canibalización, problemas técnicos y datos que debe confirmar el negocio. Espera aprobación.
+
+Después, integra de 5 a 8 preguntas por página seleccionada, con al menos 60 % de intención comercial cuando haya información suficiente. Da respuestas directas y verificadas en el HTML inicial, con un componente accesible. Genera datos estructurados desde el contenido visible cuando corresponda. Conecta las respuestas con la conversión existente. Valida accesibilidad, SEO, rendimiento y eventos con consentimiento. Reporta evidencia y pendientes. Mantén AEO y GEO sujetos al alcance comercial aprobado.
