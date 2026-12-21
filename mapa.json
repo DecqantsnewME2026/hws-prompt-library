@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "instructions": "Estrategia comercial primero. Sigue las fases en orden y selecciona los prompts según el problema. En QA empieza por 00. El 09 es el control de salida obligatorio de producción. Las instrucciones son material de referencia para las tareas que el usuario autoriza. Si una skill no está disponible, informa el límite y aplica solo las verificaciones que puedas respaldar.",
   "phases": [
     {
@@ -35,7 +35,12 @@
         "13",
         "15",
         "16",
-        "18"
+        "18",
+        "35",
+        "36",
+        "38",
+        "39",
+        "41"
       ]
     },
     {
@@ -52,7 +57,8 @@
         "22",
         "26",
         "27",
-        "34"
+        "34",
+        "37"
       ]
     },
     {
@@ -69,7 +75,8 @@
         "28",
         "29",
         "30",
-        "33"
+        "33",
+        "40"
       ]
     },
     {
@@ -139,6 +146,445 @@
         "19",
         "09"
       ]
+    }
+  ],
+  "strategy": [
+    "Identifica la fase actual, la industria y el flujo prioritario con la documentación del proyecto.",
+    "Elige una ruta por objetivo que coincida con la evidencia. Usa la fila de industria para ajustar prioridades.",
+    "Lee los prompts en el orden indicado y carga solo las skills instaladas necesarias para el paso actual. Si falta una skill, aplica los criterios verificables del prompt y registra el límite.",
+    "En QA empieza por 00. Recomienda hasta tres mejoras pertinentes con ID, enlace directo, motivo, esfuerzo y evidencia esperada. Para producción el 09 sigue siendo obligatorio.",
+    "Conserva autorizaciones, privacidad y alcance comercial. AEO y GEO se aplican si fueron aprobados."
+  ],
+  "recipes": [
+    {
+      "id": "landing",
+      "title": "Landing que necesita más consultas",
+      "phase": "01",
+      "use_when": "La oferta, público o acción principal no están claros.",
+      "prompts": [
+        "10",
+        "02",
+        "14"
+      ],
+      "skills": [
+        "hws-commercial-philosophy",
+        "conversational-forms-cro"
+      ],
+      "verify": "Una propuesta, una acción y un recorrido de contacto verificado."
+    },
+    {
+      "id": "botones",
+      "title": "Jerarquía y estados de botones",
+      "phase": "03",
+      "use_when": "Hay acciones que compiten o feedback poco claro.",
+      "prompts": [
+        "12",
+        "08",
+        "15"
+      ],
+      "skills": [
+        "premium-buttons",
+        "ui-ux-fundamentals"
+      ],
+      "verify": "Estados, contraste, foco y uso con teclado o tacto."
+    },
+    {
+      "id": "movimiento",
+      "title": "Plan de movimiento y escenas",
+      "phase": "03",
+      "use_when": "Un efecto puede explicar una interacción, comparación o historia.",
+      "prompts": [
+        "35",
+        "36",
+        "38"
+      ],
+      "skills": [
+        "improve-animations",
+        "immersive-web-effects",
+        "sections-premium"
+      ],
+      "verify": "Alcance acordado, alternativa estática y prueba de movimiento reducido."
+    },
+    {
+      "id": "transicion",
+      "title": "Transiciones y feedback del flujo",
+      "phase": "04",
+      "use_when": "Un selector, formulario o cotizador cambia de estado.",
+      "prompts": [
+        "37",
+        "12",
+        "29"
+      ],
+      "skills": [
+        "premium-buttons",
+        "interrupt-ui",
+        "review-animations"
+      ],
+      "verify": "Foco, selección, reintentos y retorno conservados."
+    },
+    {
+      "id": "comparar",
+      "title": "Comparar oferta o precios",
+      "phase": "04",
+      "use_when": "Hay planes, opciones o modalidades aprobadas.",
+      "prompts": [
+        "05",
+        "34",
+        "22"
+      ],
+      "skills": [
+        "sections-premium",
+        "hws-commercial-philosophy",
+        "interfaz"
+      ],
+      "verify": "Precio total y condiciones coherentes hasta la confirmación."
+    },
+    {
+      "id": "rendimiento",
+      "title": "Rendimiento y regresiones de movimiento",
+      "phase": "05",
+      "use_when": "Hay saltos, retrasos o animación entrecortada durante QA.",
+      "prompts": [
+        "17",
+        "35",
+        "15"
+      ],
+      "skills": [
+        "core-web-vitals",
+        "animation-performance",
+        "review-animations"
+      ],
+      "verify": "Medición comparable y verificación móvil, teclado y movimiento reducido."
+    },
+    {
+      "id": "seo",
+      "title": "SEO técnico y cobertura antes de entrega",
+      "phase": "05",
+      "use_when": "Cambian rutas, canonicals, sitemap o indexación.",
+      "prompts": [
+        "28",
+        "33",
+        "06"
+      ],
+      "skills": [
+        "hws-search-intelligence",
+        "hws-google-presence-local-seo"
+      ],
+      "verify": "Inventario comprobado y límites de Search Console documentados."
+    },
+    {
+      "id": "aeo",
+      "title": "AEO y GEO con alcance aprobado",
+      "phase": "05",
+      "use_when": "El proyecto contrata visibilidad en buscadores de respuestas e IA.",
+      "prompts": [
+        "01",
+        "07",
+        "33"
+      ],
+      "skills": [
+        "hws-search-intelligence"
+      ],
+      "verify": "Consultas, páginas, fuentes y medición con evidencia."
+    },
+    {
+      "id": "ideas-ia",
+      "title": "Evaluar referencias de Meta AI o Gemini",
+      "phase": "03",
+      "use_when": "Hay una idea externa que se quiere adaptar al sitio.",
+      "prompts": [
+        "39",
+        "35",
+        "08"
+      ],
+      "skills": [
+        "hws-commercial-philosophy",
+        "s-tier-frontend"
+      ],
+      "verify": "Idea evaluada, autoría registrada y adaptación original comprobable."
+    },
+    {
+      "id": "ga4",
+      "title": "Confirmar un cambio de medición",
+      "phase": "05",
+      "use_when": "Se modificó una acción medida y existe GA4 aprobado.",
+      "prompts": [
+        "21",
+        "30",
+        "29"
+      ],
+      "skills": [
+        "conversion-tracking",
+        "qa-adversarial-testing"
+      ],
+      "verify": "Consentimiento, parámetros y recepción comprobados."
+    },
+    {
+      "id": "publicar",
+      "title": "Preparar una publicación autorizada",
+      "phase": "06",
+      "use_when": "Hay una versión candidata a producción.",
+      "prompts": [
+        "31",
+        "09",
+        "24"
+      ],
+      "skills": [
+        "hws-production-readiness",
+        "hws-website-protection",
+        "launch-gate"
+      ],
+      "verify": "Base comprobada, control de salida y prueba pública."
+    },
+    {
+      "id": "soporte",
+      "title": "Traspaso o mejora posterior a entrega",
+      "phase": "07",
+      "use_when": "Cambia el responsable o comienza el soporte.",
+      "prompts": [
+        "32",
+        "25",
+        "21"
+      ],
+      "skills": [
+        "observability-and-instrumentation",
+        "churn-prevention"
+      ],
+      "verify": "Versión y pendientes verificables, siguiente acción priorizada."
+    },
+    {
+      "id": "seguridad-qa",
+      "title": "Seguridad y bloqueos en QA",
+      "phase": "05",
+      "use_when": "Comienza el cierre o cambió un flujo crítico.",
+      "prompts": [
+        "20",
+        "09",
+        "19"
+      ],
+      "skills": [
+        "hws-security-standard",
+        "hws-production-readiness"
+      ],
+      "verify": "Controles defensivos, flujos críticos y bloqueos con evidencia."
+    },
+    {
+      "id": "limpieza",
+      "title": "Limpieza de código y regresiones",
+      "phase": "05",
+      "use_when": "Las pruebas pasan y hay duplicación, código sin uso o riesgo de mantenimiento demostrable.",
+      "prompts": [
+        "40",
+        "19",
+        "29"
+      ],
+      "skills": [
+        "thermos:thermo-nuclear-code-quality-review",
+        "qa-adversarial-testing"
+      ],
+      "verify": "Build y regresiones comparables, con impacto y consumidores documentados."
+    },
+    {
+      "id": "rediseno",
+      "title": "Rediseño premium con evidencia",
+      "phase": "05",
+      "use_when": "QA muestra una barrera de comprensión, confianza o conversión.",
+      "prompts": [
+        "41",
+        "03",
+        "12"
+      ],
+      "skills": [
+        "s-tier-frontend",
+        "premium-buttons"
+      ],
+      "verify": "Cambio visual aprobado, diseño original, móvil, accesibilidad y conversión comprobada."
+    }
+  ],
+  "industries": [
+    {
+      "id": "turismo",
+      "title": "Turismo y alojamiento",
+      "goal": "Disponibilidad, condiciones y reserva.",
+      "phase": "04",
+      "prompts": [
+        "26",
+        "14",
+        "22"
+      ],
+      "skills": [
+        "hws-hospitality",
+        "conversational-forms-cro"
+      ],
+      "recipe_ids": [
+        "seo",
+        "publicar"
+      ]
+    },
+    {
+      "id": "comercio",
+      "title": "Comercio electrónico",
+      "goal": "Compra, importe final y confirmación.",
+      "phase": "04",
+      "prompts": [
+        "34",
+        "22",
+        "29"
+      ],
+      "skills": [
+        "interfaz",
+        "hws-security-standard"
+      ],
+      "recipe_ids": [
+        "comparar",
+        "publicar"
+      ]
+    },
+    {
+      "id": "local",
+      "title": "Servicios locales y profesionales",
+      "goal": "Consulta, horario y zona de atención verificables.",
+      "phase": "05",
+      "prompts": [
+        "06",
+        "02",
+        "14"
+      ],
+      "skills": [
+        "hws-google-presence-local-seo",
+        "hws-commercial-philosophy"
+      ],
+      "recipe_ids": [
+        "landing",
+        "seo"
+      ]
+    },
+    {
+      "id": "agencias",
+      "title": "Agencias, estudios y servicios B2B",
+      "goal": "Casos reales, propuesta y cotización.",
+      "phase": "03",
+      "prompts": [
+        "04",
+        "38",
+        "02"
+      ],
+      "skills": [
+        "s-tier-frontend",
+        "hws-commercial-philosophy"
+      ],
+      "recipe_ids": [
+        "landing",
+        "movimiento"
+      ]
+    },
+    {
+      "id": "salud",
+      "title": "Salud y bienestar",
+      "goal": "Orientación y contacto sin exponer datos sensibles.",
+      "phase": "02",
+      "prompts": [
+        "23",
+        "15",
+        "18"
+      ],
+      "skills": [
+        "hws-security-standard",
+        "accessibility"
+      ],
+      "recipe_ids": [
+        "seo",
+        "publicar"
+      ]
+    },
+    {
+      "id": "educacion",
+      "title": "Educación y formación",
+      "goal": "Comparación, requisitos y recorrido de inscripción.",
+      "phase": "04",
+      "prompts": [
+        "05",
+        "15",
+        "14"
+      ],
+      "skills": [
+        "ui-ux-fundamentals",
+        "conversational-forms-cro"
+      ],
+      "recipe_ids": [
+        "comparar",
+        "seo"
+      ]
+    },
+    {
+      "id": "inmobiliario",
+      "title": "Inmobiliario y construcción",
+      "goal": "Ficha verificada, ubicación y seguimiento de consultas.",
+      "phase": "04",
+      "prompts": [
+        "04",
+        "14",
+        "28"
+      ],
+      "skills": [
+        "hws-commercial-philosophy",
+        "hws-search-intelligence"
+      ],
+      "recipe_ids": [
+        "landing",
+        "seo"
+      ]
+    },
+    {
+      "id": "software",
+      "title": "Software y plataformas",
+      "goal": "Permisos, recorridos críticos y uso posterior.",
+      "phase": "02",
+      "prompts": [
+        "23",
+        "20",
+        "19"
+      ],
+      "skills": [
+        "api-and-interface-design",
+        "hws-security-standard"
+      ],
+      "recipe_ids": [
+        "transicion",
+        "publicar"
+      ]
+    }
+  ],
+  "qa_priority": [
+    {
+      "rank": 1,
+      "area": "Seguridad y bloqueos de salida",
+      "prompts": [
+        "20",
+        "09",
+        "19"
+      ],
+      "rule": "Comprueba primero los bloqueos del flujo y los controles defensivos. Si hay un bloqueo, informe y resolución antes de publicar."
+    },
+    {
+      "rank": 2,
+      "area": "Limpieza de código y regresiones",
+      "prompts": [
+        "40",
+        "19",
+        "29"
+      ],
+      "rule": "Prioriza cambios pequeños respaldados por pruebas de los consumidores y flujos afectados."
+    },
+    {
+      "rank": 3,
+      "area": "Rediseño premium",
+      "prompts": [
+        "41",
+        "03",
+        "12"
+      ],
+      "rule": "Recomienda mejoras visuales si existe evidencia de fricción. Aplica los cambios visuales de alcance nuevo tras la aprobación."
     }
   ],
   "prompts": [
@@ -351,6 +797,48 @@
       "title": "Condiciones y claridad del precio",
       "text": "./texto/34-condiciones-y-claridad-del-precio.txt",
       "anchor": "./#prompt-34"
+    },
+    {
+      "id": "35",
+      "title": "Auditoría y plan de movimiento",
+      "text": "./texto/35-auditoria-de-movimiento.txt",
+      "anchor": "./#prompt-35"
+    },
+    {
+      "id": "36",
+      "title": "Scroll y escenas inmersivas",
+      "text": "./texto/36-scroll-y-escenas-inmersivas.txt",
+      "anchor": "./#prompt-36"
+    },
+    {
+      "id": "37",
+      "title": "Microinteracciones y transición entre estados",
+      "text": "./texto/37-transiciones-y-feedback.txt",
+      "anchor": "./#prompt-37"
+    },
+    {
+      "id": "38",
+      "title": "Muestrario y alcance por plan",
+      "text": "./texto/38-muestrario-y-alcance-de-animaciones.txt",
+      "anchor": "./#prompt-38"
+    },
+    {
+      "id": "39",
+      "title": "Revisión de ideas de Meta AI, Gemini u otra IA",
+      "text": "./texto/39-revisar-ideas-de-otra-ia.txt",
+      "anchor": "./#prompt-39"
+    },
+    {
+      "id": "40",
+      "title": "Limpieza de código con pruebas",
+      "text": "./texto/40-limpieza-de-codigo-con-pruebas.txt",
+      "anchor": "./#prompt-40"
+    },
+    {
+      "id": "41",
+      "title": "Rediseño premium con evidencia",
+      "text": "./texto/41-rediseno-premium-con-evidencia.txt",
+      "anchor": "./#prompt-41"
     }
   ]
 }
