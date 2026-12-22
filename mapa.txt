@@ -28,6 +28,32 @@ Estrategia comercial primero. Sigue las fases en orden y selecciona los prompts 
 4. En QA empieza por 00. Recomienda hasta tres mejoras pertinentes con ID, enlace directo, motivo, esfuerzo y evidencia esperada. Para producción el 09 sigue siendo obligatorio.
 5. Conserva autorizaciones, privacidad y alcance comercial. AEO y GEO se aplican si fueron aprobados.
 
+## Skills por fase
+
+Protocolos HWS propios (hws-*, launch-gate) se usan sin enlace público. Las demás son de terceros: revisa licencia y código antes de instalar.
+
+| Fase | Skills |
+|---|---|
+| 01 · Estrategia y alcance | customer-panel, claude-council |
+| 02 · Arquitectura y riesgo | hws-security-standard, claude-council, understand-anything, openai-security |
+| 03 · Diseño e interacción | unslop, claude-council |
+| 04 · Desarrollo y conversión | understand-anything, openai-security, codex-plugin-cc |
+| 05 · QA y búsqueda | hws-security-standard, hws-search-intelligence, codex-plugin-cc, trailofbits, security-audit, cybersecurity-skills, understand-anything |
+| 06 · Producción | hws-security-standard, hws-production-readiness, hws-website-protection, launch-gate, security-audit, cybersecurity-skills |
+| 07 · Postventa | customer-panel, understand-anything |
+
+### Fuentes
+
+- [Panel de 100 clientes simulados](https://github.com/talalshaikh/customer-panel) (MIT; Claude Code y Codex; commit 794d23d2): Prueba oferta, precios y paquetes con perfiles de distinto presupuesto. Son hipótesis: confirma con clientes reales.
+- [Consejo que juzga una idea](https://github.com/TorpedoD/claude-council) (MIT; Claude Code y Codex; commit f963fd62): Cinco miradas, revisión cruzada y veredicto. Con 'with codex' suma una pasada de Codex. El diario de decisiones requiere jq.
+- [Codex revisa y cuestiona](https://github.com/openai/codex-plugin-cc) (Apache-2.0; Claude Code; commit db52e28f): Plugin oficial de OpenAI: /codex:adversarial-review y /codex:review. Envía el contenido revisado a OpenAI.
+- [Understand Anything](https://github.com/KnowifyLab/Understand-Anything) (MIT; Claude Code; commit 92b20966): Grafo de un proyecto existente: /understand. Instalada sin hooks automáticos. Gasta muchos tokens en repos grandes.
+- [Unslop](https://github.com/heydamir/unslop) (CC BY 4.0, Damir Sokolovsky; Claude Code y Codex; commit 896748a3): Corrige interfaces con aspecto genérico de IA sin cambiar funciones. La copia HWS está adaptada.
+- [Anthropic Cybersecurity Skills (comunidad)](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) (Apache-2.0; Claude Code y Codex; commit 54a79883): Auditoría avanzada. Apagada por defecto. No es un proyecto de Anthropic.
+- [Auditoría de seguridad](https://github.com/cloudflare/security-audit-skill) (MIT; Claude Code y Codex): Revisión de seguridad del código.
+- [Revisión de cambios y CVSS](https://github.com/trailofbits/skills) (CC BY-SA 4.0; Claude Code y Codex): differential-review, cvss-scoring y agentic-actions-auditor.
+- [Modelo de amenazas y buenas prácticas](https://github.com/openai/skills) (Apache-2.0; Claude Code y Codex): security-threat-model y security-best-practices.
+
 ## Prioridades de QA
 
 1. Seguridad y bloqueos de salida. Comprueba primero los bloqueos del flujo y los controles defensivos. Si hay un bloqueo, informe y resolución antes de publicar. Prompts: [20](./texto/20-hws.txt), [09](./texto/09-produccion-y-seguridad.txt), [19](./texto/19-hws.txt).

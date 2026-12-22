@@ -10,6 +10,10 @@
       "prompts": [
         "10",
         "11"
+      ],
+      "skills": [
+        "customer-panel",
+        "claude-council"
       ]
     },
     {
@@ -20,6 +24,12 @@
       "prompts": [
         "20",
         "23"
+      ],
+      "skills": [
+        "hws-security-standard",
+        "claude-council",
+        "understand-anything",
+        "openai-security"
       ]
     },
     {
@@ -41,6 +51,10 @@
         "38",
         "39",
         "41"
+      ],
+      "skills": [
+        "unslop",
+        "claude-council"
       ]
     },
     {
@@ -59,6 +73,11 @@
         "27",
         "34",
         "37"
+      ],
+      "skills": [
+        "understand-anything",
+        "openai-security",
+        "codex-plugin-cc"
       ]
     },
     {
@@ -77,6 +96,15 @@
         "30",
         "33",
         "40"
+      ],
+      "skills": [
+        "hws-security-standard",
+        "hws-search-intelligence",
+        "codex-plugin-cc",
+        "trailofbits",
+        "security-audit",
+        "cybersecurity-skills",
+        "understand-anything"
       ]
     },
     {
@@ -88,6 +116,14 @@
         "09",
         "24",
         "31"
+      ],
+      "skills": [
+        "hws-security-standard",
+        "hws-production-readiness",
+        "hws-website-protection",
+        "launch-gate",
+        "security-audit",
+        "cybersecurity-skills"
       ]
     },
     {
@@ -98,6 +134,10 @@
       "prompts": [
         "25",
         "32"
+      ],
+      "skills": [
+        "customer-panel",
+        "understand-anything"
       ]
     }
   ],
@@ -839,6 +879,126 @@
       "title": "Rediseño premium con evidencia",
       "text": "./texto/41-rediseno-premium-con-evidencia.txt",
       "anchor": "./#prompt-41"
+    }
+  ],
+  "skill_catalog": [
+    {
+      "id": "customer-panel",
+      "name": "Panel de 100 clientes simulados",
+      "url": "https://github.com/talalshaikh/customer-panel",
+      "commit": "794d23d2b965c5da5b97eb6e7dc9a1567cc7aa64",
+      "license": "MIT",
+      "tools": "Claude Code y Codex",
+      "use": "Prueba oferta, precios y paquetes con perfiles de distinto presupuesto. Son hipótesis: confirma con clientes reales.",
+      "phases": [
+        "01",
+        "07"
+      ]
+    },
+    {
+      "id": "claude-council",
+      "name": "Consejo que juzga una idea",
+      "url": "https://github.com/TorpedoD/claude-council",
+      "commit": "f963fd62a4234735b194a916c86539d92bfb6389",
+      "license": "MIT",
+      "tools": "Claude Code y Codex",
+      "use": "Cinco miradas, revisión cruzada y veredicto. Con 'with codex' suma una pasada de Codex. El diario de decisiones requiere jq.",
+      "phases": [
+        "01",
+        "02",
+        "03"
+      ]
+    },
+    {
+      "id": "codex-plugin-cc",
+      "name": "Codex revisa y cuestiona",
+      "url": "https://github.com/openai/codex-plugin-cc",
+      "commit": "db52e28f4d9ded852ab3942cea316258ae4ef346",
+      "license": "Apache-2.0",
+      "tools": "Claude Code",
+      "use": "Plugin oficial de OpenAI: /codex:adversarial-review y /codex:review. Envía el contenido revisado a OpenAI.",
+      "phases": [
+        "04",
+        "05"
+      ]
+    },
+    {
+      "id": "understand-anything",
+      "name": "Understand Anything",
+      "url": "https://github.com/KnowifyLab/Understand-Anything",
+      "commit": "92b209661b7a0f327938312ca20a90a0dc4b14c5",
+      "license": "MIT",
+      "tools": "Claude Code",
+      "use": "Grafo de un proyecto existente: /understand. Instalada sin hooks automáticos. Gasta muchos tokens en repos grandes.",
+      "phases": [
+        "02",
+        "04",
+        "05",
+        "07"
+      ]
+    },
+    {
+      "id": "unslop",
+      "name": "Unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "commit": "896748a3220f50b16070b065941d9abba9e9b4f3",
+      "license": "CC BY 4.0, Damir Sokolovsky",
+      "tools": "Claude Code y Codex",
+      "use": "Corrige interfaces con aspecto genérico de IA sin cambiar funciones. La copia HWS está adaptada.",
+      "phases": [
+        "03"
+      ]
+    },
+    {
+      "id": "cybersecurity-skills",
+      "name": "Anthropic Cybersecurity Skills (comunidad)",
+      "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+      "commit": "54a79883",
+      "license": "Apache-2.0",
+      "tools": "Claude Code y Codex",
+      "use": "Auditoría avanzada. Apagada por defecto. No es un proyecto de Anthropic.",
+      "phases": [
+        "05",
+        "06"
+      ]
+    },
+    {
+      "id": "security-audit",
+      "name": "Auditoría de seguridad",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "commit": null,
+      "license": "MIT",
+      "tools": "Claude Code y Codex",
+      "use": "Revisión de seguridad del código.",
+      "phases": [
+        "05",
+        "06"
+      ]
+    },
+    {
+      "id": "trailofbits",
+      "name": "Revisión de cambios y CVSS",
+      "url": "https://github.com/trailofbits/skills",
+      "commit": null,
+      "license": "CC BY-SA 4.0",
+      "tools": "Claude Code y Codex",
+      "use": "differential-review, cvss-scoring y agentic-actions-auditor.",
+      "phases": [
+        "05"
+      ]
+    },
+    {
+      "id": "openai-security",
+      "name": "Modelo de amenazas y buenas prácticas",
+      "url": "https://github.com/openai/skills",
+      "commit": null,
+      "license": "Apache-2.0",
+      "tools": "Claude Code y Codex",
+      "use": "security-threat-model y security-best-practices.",
+      "phases": [
+        "02",
+        "04"
+      ]
     }
   ]
 }
