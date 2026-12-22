@@ -36,9 +36,9 @@ Protocolos HWS propios (hws-*, launch-gate) se usan sin enlace público. Las dem
 |---|---|
 | 01 · Estrategia y alcance | customer-panel, claude-council |
 | 02 · Arquitectura y riesgo | hws-security-standard, claude-council, understand-anything, openai-security |
-| 03 · Diseño e interacción | unslop, claude-council |
-| 04 · Desarrollo y conversión | understand-anything, openai-security, codex-plugin-cc |
-| 05 · QA y búsqueda | hws-security-standard, hws-search-intelligence, codex-plugin-cc, trailofbits, security-audit, cybersecurity-skills, understand-anything |
+| 03 · Diseño e interacción | antislop, unslop, claude-council |
+| 04 · Desarrollo y conversión | antislop, understand-anything, openai-security, codex-plugin-cc |
+| 05 · QA y búsqueda | hws-security-standard, hws-search-intelligence, antislop, codex-plugin-cc, trailofbits, security-audit, cybersecurity-skills, understand-anything |
 | 06 · Producción | hws-security-standard, hws-production-readiness, hws-website-protection, launch-gate, security-audit, cybersecurity-skills |
 | 07 · Postventa | customer-panel, understand-anything |
 
@@ -49,6 +49,7 @@ Protocolos HWS propios (hws-*, launch-gate) se usan sin enlace público. Las dem
 - [Codex revisa y cuestiona](https://github.com/openai/codex-plugin-cc) (Apache-2.0; Claude Code; commit db52e28f): Plugin oficial de OpenAI: /codex:adversarial-review y /codex:review. Envía el contenido revisado a OpenAI.
 - [Understand Anything](https://github.com/KnowifyLab/Understand-Anything) (MIT; Claude Code; commit 92b20966): Grafo de un proyecto existente: /understand. Instalada sin hooks automáticos. Gasta muchos tokens en repos grandes.
 - [Unslop](https://github.com/heydamir/unslop) (CC BY 4.0, Damir Sokolovsky; Claude Code y Codex; commit 896748a3): Corrige interfaces con aspecto genérico de IA sin cambiar funciones. La copia HWS está adaptada.
+- [Antislop (filtro base)](https://github.com/miqdadbadjuber/anti-slop) (MIT; Claude Code; commit 3005235d): Reglas contra diseño, texto y código genérico. En diseño va antes que unslop: antislop previene y unslop corrige.
 - [Anthropic Cybersecurity Skills (comunidad)](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) (Apache-2.0; Claude Code y Codex; commit 54a79883): Auditoría avanzada. Apagada por defecto. No es un proyecto de Anthropic.
 - [Auditoría de seguridad](https://github.com/cloudflare/security-audit-skill) (MIT; Claude Code y Codex): Revisión de seguridad del código.
 - [Revisión de cambios y CVSS](https://github.com/trailofbits/skills) (CC BY-SA 4.0; Claude Code y Codex): differential-review, cvss-scoring y agentic-actions-auditor.

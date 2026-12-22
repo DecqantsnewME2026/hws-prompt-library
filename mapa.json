@@ -53,6 +53,7 @@
         "41"
       ],
       "skills": [
+        "antislop",
         "unslop",
         "claude-council"
       ]
@@ -75,6 +76,7 @@
         "37"
       ],
       "skills": [
+        "antislop",
         "understand-anything",
         "openai-security",
         "codex-plugin-cc"
@@ -100,6 +102,7 @@
       "skills": [
         "hws-security-standard",
         "hws-search-intelligence",
+        "antislop",
         "codex-plugin-cc",
         "trailofbits",
         "security-audit",
@@ -947,6 +950,20 @@
       "use": "Corrige interfaces con aspecto genérico de IA sin cambiar funciones. La copia HWS está adaptada.",
       "phases": [
         "03"
+      ]
+    },
+    {
+      "id": "antislop",
+      "name": "Antislop (filtro base)",
+      "url": "https://github.com/miqdadbadjuber/anti-slop",
+      "commit": "3005235d030b4793146ad9afe8d01045efd90e1d",
+      "license": "MIT",
+      "tools": "Claude Code",
+      "use": "Reglas contra diseño, texto y código genérico. En diseño va antes que unslop: antislop previene y unslop corrige.",
+      "phases": [
+        "03",
+        "04",
+        "05"
       ]
     },
     {
