@@ -118,7 +118,8 @@
       "prompts": [
         "09",
         "24",
-        "31"
+        "31",
+        "42"
       ],
       "skills": [
         "hws-security-standard",
@@ -196,7 +197,8 @@
     "Elige una ruta por objetivo que coincida con la evidencia. Usa la fila de industria para ajustar prioridades.",
     "Lee los prompts en el orden indicado y carga solo las skills instaladas necesarias para el paso actual. Si falta una skill, aplica los criterios verificables del prompt y registra el límite.",
     "En QA empieza por 00. Recomienda hasta tres mejoras pertinentes con ID, enlace directo, motivo, esfuerzo y evidencia esperada. Para producción el 09 sigue siendo obligatorio.",
-    "Conserva autorizaciones, privacidad y alcance comercial. AEO y GEO se aplican si fueron aprobados."
+    "Conserva autorizaciones, privacidad y alcance comercial. AEO y GEO se aplican si fueron aprobados.",
+    "Tras publicar un sitio público e indexable, cierra con 42: buscadores, perfiles del negocio y LinkedIn, con autorización para cada cuenta."
   ],
   "recipes": [
     {
@@ -378,6 +380,23 @@
         "launch-gate"
       ],
       "verify": "Base comprobada, control de salida y prueba pública."
+    },
+    {
+      "id": "presencia-externa",
+      "title": "Presencia externa tras publicar",
+      "phase": "06",
+      "use_when": "Un sitio público ya está en vivo y verificado.",
+      "prompts": [
+        "42",
+        "33",
+        "06"
+      ],
+      "skills": [
+        "hws-search-intelligence",
+        "playwright-cli",
+        "launch-gate"
+      ],
+      "verify": "Sitemap aceptado, exclusiones revisadas, datos iguales en cada perfil y pendientes con responsable."
     },
     {
       "id": "soporte",
@@ -882,6 +901,12 @@
       "title": "Rediseño premium con evidencia",
       "text": "./texto/41-rediseno-premium-con-evidencia.txt",
       "anchor": "./#prompt-41"
+    },
+    {
+      "id": "42",
+      "title": "Presencia externa tras publicar",
+      "text": "./texto/42-presencia-externa-tras-publicar.txt",
+      "anchor": "./#prompt-42"
     }
   ],
   "skill_catalog": [

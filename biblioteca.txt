@@ -9,7 +9,7 @@ Estrategia comercial primero. Sigue las fases en orden y selecciona los prompts 
 | 03 · Diseño e interacción | ¿La persona puede entender, navegar y actuar? | Define la jerarquía, los controles y el estándar de uso. | [03](./texto/03-refinamiento-visual.txt), [04](./texto/04-portafolio-editorial.txt), [08](./texto/08-estandar-global-diseno-ux.txt), [12](./texto/12-hws.txt), [13](./texto/13-hws.txt), [15](./texto/15-hws.txt), [16](./texto/16-hws.txt), [18](./texto/18-hws.txt), [35](./texto/35-auditoria-de-movimiento.txt), [36](./texto/36-scroll-y-escenas-inmersivas.txt), [38](./texto/38-muestrario-y-alcance-de-animaciones.txt), [39](./texto/39-revisar-ideas-de-otra-ia.txt), [41](./texto/41-rediseno-premium-con-evidencia.txt) |
 | 04 · Desarrollo y conversión | ¿Funcionan los caminos de contacto, compra o reserva? | Implementa y verifica los recorridos aprobados. | [02](./texto/02-ux-y-conversion.txt), [05](./texto/05-comparador-comercial.txt), [14](./texto/14-hws.txt), [17](./texto/17-hws.txt), [21](./texto/21-hws.txt), [22](./texto/22-hws.txt), [26](./texto/26-hws.txt), [27](./texto/27-hws.txt), [34](./texto/34-condiciones-y-claridad-del-precio.txt), [37](./texto/37-transiciones-y-feedback.txt) |
 | 05 · QA y búsqueda | ¿Qué funciona, qué falta verificar y qué mejora se justifica? | Empieza en 00. Selecciona hasta tres mejoras opcionales y registra la evidencia. SEO básico aplica a sitios indexables. AEO y GEO requieren alcance aprobado. | [00](./texto/00-recomendacion-final.txt), [01](./texto/01-seo-transaccional-aeo-geo.txt), [06](./texto/06-presencia-google-y-seo-local.txt), [07](./texto/07-visibilidad-ia-y-medicion.txt), [19](./texto/19-hws.txt), [28](./texto/28-hws.txt), [29](./texto/29-regresion-navegacion-y-estado.txt), [30](./texto/30-ga4-debugview.txt), [33](./texto/33-rastreo-y-cobertura-real.txt), [40](./texto/40-limpieza-de-codigo-con-pruebas.txt) |
-| 06 · Producción | ¿La versión candidata cumple los controles de salida? | Aplica 09 antes del lanzamiento y 24 con la publicación autorizada. | [09](./texto/09-produccion-y-seguridad.txt), [24](./texto/24-hws.txt), [31](./texto/31-version-activa-y-regresion.txt) |
+| 06 · Producción | ¿La versión candidata cumple los controles de salida? | Aplica 09 antes del lanzamiento y 24 con la publicación autorizada. | [09](./texto/09-produccion-y-seguridad.txt), [24](./texto/24-hws.txt), [31](./texto/31-version-activa-y-regresion.txt), [42](./texto/42-presencia-externa-tras-publicar.txt) |
 | 07 · Postventa | ¿Qué indican el uso, el soporte y las métricas disponibles? | Prioriza mantenimiento y mejoras medibles. | [25](./texto/25-hws.txt), [32](./texto/32-traspaso-entre-asistentes.txt) |
 
 ## Rutas por tipo de proyecto
@@ -27,6 +27,34 @@ Estrategia comercial primero. Sigue las fases en orden y selecciona los prompts 
 3. Lee los prompts en el orden indicado y carga solo las skills instaladas necesarias para el paso actual. Si falta una skill, aplica los criterios verificables del prompt y registra el límite.
 4. En QA empieza por 00. Recomienda hasta tres mejoras pertinentes con ID, enlace directo, motivo, esfuerzo y evidencia esperada. Para producción el 09 sigue siendo obligatorio.
 5. Conserva autorizaciones, privacidad y alcance comercial. AEO y GEO se aplican si fueron aprobados.
+6. Tras publicar un sitio público e indexable, cierra con 42: buscadores, perfiles del negocio y LinkedIn, con autorización para cada cuenta.
+
+## Skills por fase
+
+Protocolos HWS propios (hws-*, launch-gate) se usan sin enlace público. Las demás son de terceros: revisa licencia y código antes de instalar.
+
+| Fase | Skills |
+|---|---|
+| 01 · Estrategia y alcance | customer-panel, claude-council |
+| 02 · Arquitectura y riesgo | hws-security-standard, claude-council, understand-anything, openai-security |
+| 03 · Diseño e interacción | antislop, unslop, claude-council |
+| 04 · Desarrollo y conversión | antislop, understand-anything, openai-security, codex-plugin-cc |
+| 05 · QA y búsqueda | hws-security-standard, hws-search-intelligence, antislop, codex-plugin-cc, trailofbits, security-audit, cybersecurity-skills, understand-anything |
+| 06 · Producción | hws-security-standard, hws-production-readiness, hws-website-protection, launch-gate, security-audit, cybersecurity-skills |
+| 07 · Postventa | customer-panel, understand-anything |
+
+### Fuentes
+
+- [Panel de 100 clientes simulados](https://github.com/talalshaikh/customer-panel) (MIT; Claude Code y Codex; commit 794d23d2): Prueba oferta, precios y paquetes con perfiles de distinto presupuesto. Son hipótesis: confirma con clientes reales.
+- [Consejo que juzga una idea](https://github.com/TorpedoD/claude-council) (MIT; Claude Code y Codex; commit f963fd62): Cinco miradas, revisión cruzada y veredicto. Con 'with codex' suma una pasada de Codex. El diario de decisiones requiere jq.
+- [Codex revisa y cuestiona](https://github.com/openai/codex-plugin-cc) (Apache-2.0; Claude Code; commit db52e28f): Plugin oficial de OpenAI: /codex:adversarial-review y /codex:review. Envía el contenido revisado a OpenAI.
+- [Understand Anything](https://github.com/KnowifyLab/Understand-Anything) (MIT; Claude Code; commit 92b20966): Grafo de un proyecto existente: /understand. Instalada sin hooks automáticos. Gasta muchos tokens en repos grandes.
+- [Unslop](https://github.com/heydamir/unslop) (CC BY 4.0, Damir Sokolovsky; Claude Code y Codex; commit 896748a3): Corrige interfaces con aspecto genérico de IA sin cambiar funciones. La copia HWS está adaptada.
+- [Antislop (filtro base)](https://github.com/miqdadbadjuber/anti-slop) (MIT; Claude Code; commit 3005235d): Reglas contra diseño, texto y código genérico. En diseño va antes que unslop: antislop previene y unslop corrige.
+- [Anthropic Cybersecurity Skills (comunidad)](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) (Apache-2.0; Claude Code y Codex; commit 54a79883): Auditoría avanzada. Apagada por defecto. No es un proyecto de Anthropic.
+- [Auditoría de seguridad](https://github.com/cloudflare/security-audit-skill) (MIT; Claude Code y Codex): Revisión de seguridad del código.
+- [Revisión de cambios y CVSS](https://github.com/trailofbits/skills) (CC BY-SA 4.0; Claude Code y Codex): differential-review, cvss-scoring y agentic-actions-auditor.
+- [Modelo de amenazas y buenas prácticas](https://github.com/openai/skills) (Apache-2.0; Claude Code y Codex): security-threat-model y security-best-practices.
 
 ## Prioridades de QA
 
@@ -49,6 +77,7 @@ Estrategia comercial primero. Sigue las fases en orden y selecciona los prompts 
 | Evaluar referencias de Meta AI o Gemini | Fase 03 · Diseño e interacción | Hay una idea externa que se quiere adaptar al sitio. | [39](./texto/39-revisar-ideas-de-otra-ia.txt), [35](./texto/35-auditoria-de-movimiento.txt), [08](./texto/08-estandar-global-diseno-ux.txt) | hws-commercial-philosophy, s-tier-frontend | Idea evaluada, autoría registrada y adaptación original comprobable. |
 | Confirmar un cambio de medición | Fase 05 · QA y búsqueda | Se modificó una acción medida y existe GA4 aprobado. | [21](./texto/21-hws.txt), [30](./texto/30-ga4-debugview.txt), [29](./texto/29-regresion-navegacion-y-estado.txt) | conversion-tracking, qa-adversarial-testing | Consentimiento, parámetros y recepción comprobados. |
 | Preparar una publicación autorizada | Fase 06 · Producción | Hay una versión candidata a producción. | [31](./texto/31-version-activa-y-regresion.txt), [09](./texto/09-produccion-y-seguridad.txt), [24](./texto/24-hws.txt) | hws-production-readiness, hws-website-protection, launch-gate | Base comprobada, control de salida y prueba pública. |
+| Presencia externa tras publicar | Fase 06 · Producción | Un sitio público ya está en vivo y verificado. | [42](./texto/42-presencia-externa-tras-publicar.txt), [33](./texto/33-rastreo-y-cobertura-real.txt), [06](./texto/06-presencia-google-y-seo-local.txt) | hws-search-intelligence, playwright-cli, launch-gate | Sitemap aceptado, exclusiones revisadas, datos iguales en cada perfil y pendientes con responsable. |
 | Traspaso o mejora posterior a entrega | Fase 07 · Postventa | Cambia el responsable o comienza el soporte. | [32](./texto/32-traspaso-entre-asistentes.txt), [25](./texto/25-hws.txt), [21](./texto/21-hws.txt) | observability-and-instrumentation, churn-prevention | Versión y pendientes verificables, siguiente acción priorizada. |
 | Seguridad y bloqueos en QA | Fase 05 · QA y búsqueda | Comienza el cierre o cambió un flujo crítico. | [20](./texto/20-hws.txt), [09](./texto/09-produccion-y-seguridad.txt), [19](./texto/19-hws.txt) | hws-security-standard, hws-production-readiness | Controles defensivos, flujos críticos y bloqueos con evidencia. |
 | Limpieza de código y regresiones | Fase 05 · QA y búsqueda | Las pruebas pasan y hay duplicación, código sin uso o riesgo de mantenimiento demostrable. | [40](./texto/40-limpieza-de-codigo-con-pruebas.txt), [19](./texto/19-hws.txt), [29](./texto/29-regresion-navegacion-y-estado.txt) | thermos:thermo-nuclear-code-quality-review, qa-adversarial-testing | Build y regresiones comparables, con impacto y consumidores documentados. |
@@ -436,3 +465,19 @@ Archivo: 41-rediseno-premium-con-evidencia.md
 Actúa como responsable de rediseño premium de una web HWS existente. En QA recomienda un rediseño cuando exista una barrera verificable de comprensión, confianza o conversión. Atiende primero seguridad, regresiones y bloqueos del sitio. Para diseños ya aprobados, documenta el hallazgo y solicita aprobación del alcance visual.
 
 Propón una dirección original vinculada a la industria y a una tarea del usuario. Parte del sistema, paleta y botones aprobados. Usa s-tier-frontend para dirección visual, premium-buttons para jerarquía y estados, y sections-premium solo si el problema requiere una función nueva. Entrega una comparación de la vista actual y propuesta con criterio de éxito. Valida móvil, teclado, contraste, carga y el flujo comercial existente.
+
+## 42 · Presencia externa tras publicar
+
+Archivo: 42-presencia-externa-tras-publicar.md
+
+Actúa como responsable de presencia externa de un sitio público recién publicado. Aplica esta guía al final, cuando la publicación autorizada ya pasó 24. Trabaja solo con cuentas y sitios del cliente o de HWS.
+
+Empieza por el sitio en vivo. Comprueba que cada URL del sitemap responda 200, sea canónica y no lleve noindex, y que las redirecciones lleguen a la página final en un solo paso y sin noindex. Prepara una ficha única con nombre, dominio exacto, teléfono, correo, cobertura y descripción. Usa esos mismos datos en todos los perfiles.
+
+Avanza en este orden: Search Console, con el sitemap enviado y las exclusiones revisadas; Bing Webmaster Tools, con el sitio importado o verificado; IndexNow, si la infraestructura lo admite; Perfil de Empresa de Google y Bing Places, si el negocio cumple los requisitos; página de empresa en LinkedIn. Cuando un perfil exista, agrega su URL a sameAs y enlázalo con el sitio.
+
+La persona propietaria inicia sesión, acepta términos y crea las cuentas. Lee el estado antes de proponer cambios y pide autorización para modificar datos públicos, publicar o invitar personas. No inventes dirección, reseñas, clientes ni cifras. Pide reseñas a todos los clientes, sin incentivos ni filtros.
+
+Entrega una tabla con plataforma, estado observado, fecha, evidencia, acción pendiente y responsable. Un sitemap aceptado o un aviso recibido no prueba indexación. Fija una revisión a los 28 días con datos reales y no prometas posiciones ni menciones en asistentes de IA.
+
+Skills de referencia: hws-search-intelligence, playwright-cli, launch-gate. Si están disponibles, suma schema para los datos estructurados y copywriting para los textos de los perfiles.
