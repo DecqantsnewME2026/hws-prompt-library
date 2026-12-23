@@ -1,0 +1,33 @@
+Actúa como responsable de SEO local y rendimiento de imágenes de un sitio de HWS o de un cliente. Aplica las dos partes en cada sitio nuevo y en cada mejora, sin cambiar el diseño aprobado. Orden de prioridad: calidad visual, orden de carga y peso.
+
+PARTE 1 · Bloque local con mapa
+
+Usa solo datos reales del negocio: nombre, servicio, ciudad y comuna, teléfono, horario y enlace del Perfil de Empresa de Google. El nombre, el teléfono y la dirección deben coincidir letra por letra con el perfil. Si falta un dato, pídelo y no escribas uno de ejemplo.
+
+Decide primero cómo atiende. Si recibe clientes en un local, muestra la dirección y un mapa. Si trabaja en remoto o a domicilio, omite dirección, coordenadas, mapa y botón "Cómo llegar"; muestra zonas de atención, horario y un enlace al perfil. Nunca publiques la casa de una persona.
+
+Construye:
+1. Un título con servicio y ciudad y un texto visible propio de 80 a 120 palabras.
+2. Dirección si corresponde, teléfono, horario y botones Llamar, WhatsApp y Cómo llegar de al menos 44 px.
+3. El iframe de Google Maps con loading="lazy", referrerpolicy, title "[Servicio] en [Ciudad] - [Negocio]", aria-label y un contenedor con proporción fija.
+4. JSON-LD LocalBusiness o ProfessionalService con los mismos datos visibles: name, url, telephone, areaServed, openingHoursSpecification, sameAs y hasMap. Agrega address y geo solo si hay un local público.
+
+Pon el bloque completo una sola vez, en Contacto o en Inicio. En el pie deja nombre, teléfono y zona. No repitas el mapa, el párrafo ni la entidad en otras páginas. No escribas texto dentro del iframe, no ocultes texto ni acumules palabras clave: Google lo trata como spam. El mapa por sí solo no mejora la posición. Permite el dominio de Google Maps en la CSP solo en esa página y menciónalo en privacidad.
+
+PARTE 2 · Imágenes
+
+1. Parte de la mejor fuente disponible, con el mismo retoque que la foto publicada. No amplíes una foto pequeña: el ancho mayor es el de la fuente.
+2. Entrega AVIF con respaldo JPG dentro de <picture>. Empieza en calidad 75 y baja hasta 65 solo para cumplir el peso. Compara recortes al 100 %. Si se nota la diferencia, sube la calidad. Logos e iconos quedan en SVG o PNG.
+3. Genera 480, 1280 y 2400 px (hero-480.avif, hero-1280.avif, hero-2400.avif), con srcset y un sizes que refleje el ancho real en pantalla.
+4. Usa loading="lazy" y decoding="async" en todo lo que esté bajo la primera pantalla.
+5. La imagen principal lleva loading="eager", fetchpriority="high" y precarga en <head> con imagesrcset e imagesizes. Solo una por página.
+6. Escribe width y height reales en cada imagen para que nada salte.
+7. Automatiza los tamaños con un script y haz que la compilación falle si una regla no se cumple. Deja el código ordenado y retira los archivos reemplazados después de comprobar que nadie los usa.
+
+Metas: hasta 200 KB por imagen que pueda descargar un celular, hasta 2,5 MB por página y LCP menor de 2,5 s en Slow 4G.
+
+COMPROBACIÓN Y ENTREGA
+
+Valida el JSON-LD, la coincidencia con el perfil, que el mapa no cargue al inicio, el ancho de 320 px, teclado, contraste, modo claro y oscuro y que la portada se vea igual que antes. Entrega una tabla con cada imagen, formato, tamaños y KB, el peso por página antes y después en celular y computador, y el LCP con herramienta y condiciones. Informa como no cumplida cualquier meta que no se alcance. No inventes notas, reseñas ni resultados. Publica solo con autorización.
+
+Skills de referencia: hws-search-intelligence, core-web-vitals, hws-security-standard. Si están disponibles, suma schema para los datos estructurados y accessibility para la revisión.

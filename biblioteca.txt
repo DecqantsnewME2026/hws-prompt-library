@@ -7,7 +7,7 @@ Estrategia comercial primero. Sigue las fases en orden y selecciona los prompts 
 | 01 · Estrategia y alcance | ¿A quién sirve el sitio y qué resultado debe mejorar? | Entrega un objetivo medible, alcance aprobado y criterios de aceptación. | [10](./texto/10-hws.txt), [11](./texto/11-hws.txt) |
 | 02 · Arquitectura y riesgo | ¿Hay cuentas, pagos, APIs o datos que proteger? | Define flujos, permisos, fuentes y controles proporcionales. | [20](./texto/20-hws.txt), [23](./texto/23-hws.txt) |
 | 03 · Diseño e interacción | ¿La persona puede entender, navegar y actuar? | Define la jerarquía, los controles y el estándar de uso. | [03](./texto/03-refinamiento-visual.txt), [04](./texto/04-portafolio-editorial.txt), [08](./texto/08-estandar-global-diseno-ux.txt), [12](./texto/12-hws.txt), [13](./texto/13-hws.txt), [15](./texto/15-hws.txt), [16](./texto/16-hws.txt), [18](./texto/18-hws.txt), [35](./texto/35-auditoria-de-movimiento.txt), [36](./texto/36-scroll-y-escenas-inmersivas.txt), [38](./texto/38-muestrario-y-alcance-de-animaciones.txt), [39](./texto/39-revisar-ideas-de-otra-ia.txt), [41](./texto/41-rediseno-premium-con-evidencia.txt) |
-| 04 · Desarrollo y conversión | ¿Funcionan los caminos de contacto, compra o reserva? | Implementa y verifica los recorridos aprobados. | [02](./texto/02-ux-y-conversion.txt), [05](./texto/05-comparador-comercial.txt), [14](./texto/14-hws.txt), [17](./texto/17-hws.txt), [21](./texto/21-hws.txt), [22](./texto/22-hws.txt), [26](./texto/26-hws.txt), [27](./texto/27-hws.txt), [34](./texto/34-condiciones-y-claridad-del-precio.txt), [37](./texto/37-transiciones-y-feedback.txt) |
+| 04 · Desarrollo y conversión | ¿Funcionan los caminos de contacto, compra o reserva? | Implementa y verifica los recorridos aprobados. | [02](./texto/02-ux-y-conversion.txt), [05](./texto/05-comparador-comercial.txt), [14](./texto/14-hws.txt), [17](./texto/17-hws.txt), [21](./texto/21-hws.txt), [22](./texto/22-hws.txt), [26](./texto/26-hws.txt), [27](./texto/27-hws.txt), [34](./texto/34-condiciones-y-claridad-del-precio.txt), [37](./texto/37-transiciones-y-feedback.txt), [43](./texto/43-seo-local-e-imagenes.txt) |
 | 05 · QA y búsqueda | ¿Qué funciona, qué falta verificar y qué mejora se justifica? | Empieza en 00. Selecciona hasta tres mejoras opcionales y registra la evidencia. SEO básico aplica a sitios indexables. AEO y GEO requieren alcance aprobado. | [00](./texto/00-recomendacion-final.txt), [01](./texto/01-seo-transaccional-aeo-geo.txt), [06](./texto/06-presencia-google-y-seo-local.txt), [07](./texto/07-visibilidad-ia-y-medicion.txt), [19](./texto/19-hws.txt), [28](./texto/28-hws.txt), [29](./texto/29-regresion-navegacion-y-estado.txt), [30](./texto/30-ga4-debugview.txt), [33](./texto/33-rastreo-y-cobertura-real.txt), [40](./texto/40-limpieza-de-codigo-con-pruebas.txt) |
 | 06 · Producción | ¿La versión candidata cumple los controles de salida? | Aplica 09 antes del lanzamiento y 24 con la publicación autorizada. | [09](./texto/09-produccion-y-seguridad.txt), [24](./texto/24-hws.txt), [31](./texto/31-version-activa-y-regresion.txt), [42](./texto/42-presencia-externa-tras-publicar.txt) |
 | 07 · Postventa | ¿Qué indican el uso, el soporte y las métricas disponibles? | Prioriza mantenimiento y mejoras medibles. | [25](./texto/25-hws.txt), [32](./texto/32-traspaso-entre-asistentes.txt) |
@@ -72,6 +72,7 @@ Protocolos HWS propios (hws-*, launch-gate) se usan sin enlace público. Las dem
 | Transiciones y feedback del flujo | Fase 04 · Desarrollo y conversión | Un selector, formulario o cotizador cambia de estado. | [37](./texto/37-transiciones-y-feedback.txt), [12](./texto/12-hws.txt), [29](./texto/29-regresion-navegacion-y-estado.txt) | premium-buttons, interrupt-ui, review-animations | Foco, selección, reintentos y retorno conservados. |
 | Comparar oferta o precios | Fase 04 · Desarrollo y conversión | Hay planes, opciones o modalidades aprobadas. | [05](./texto/05-comparador-comercial.txt), [34](./texto/34-condiciones-y-claridad-del-precio.txt), [22](./texto/22-hws.txt) | sections-premium, hws-commercial-philosophy, interfaz | Precio total y condiciones coherentes hasta la confirmación. |
 | Rendimiento y regresiones de movimiento | Fase 05 · QA y búsqueda | Hay saltos, retrasos o animación entrecortada durante QA. | [17](./texto/17-hws.txt), [35](./texto/35-auditoria-de-movimiento.txt), [15](./texto/15-hws.txt) | core-web-vitals, animation-performance, review-animations | Medición comparable y verificación móvil, teclado y movimiento reducido. |
+| SEO local e imágenes de alto rendimiento | Fase 04 · Desarrollo y conversión | Se construye o mejora un sitio con fotos o con atención por ciudad o zona. | [43](./texto/43-seo-local-e-imagenes.txt), [06](./texto/06-presencia-google-y-seo-local.txt), [33](./texto/33-rastreo-y-cobertura-real.txt) | hws-search-intelligence, core-web-vitals, hws-security-standard | Datos iguales al perfil, calidad comparada al 100 % y peso y LCP medidos antes y después. |
 | SEO técnico y cobertura antes de entrega | Fase 05 · QA y búsqueda | Cambian rutas, canonicals, sitemap o indexación. | [28](./texto/28-hws.txt), [33](./texto/33-rastreo-y-cobertura-real.txt), [06](./texto/06-presencia-google-y-seo-local.txt) | hws-search-intelligence, hws-google-presence-local-seo | Inventario comprobado y límites de Search Console documentados. |
 | AEO y GEO con alcance aprobado | Fase 05 · QA y búsqueda | El proyecto contrata visibilidad en buscadores de respuestas e IA. | [01](./texto/01-seo-transaccional-aeo-geo.txt), [07](./texto/07-visibilidad-ia-y-medicion.txt), [33](./texto/33-rastreo-y-cobertura-real.txt) | hws-search-intelligence | Consultas, páginas, fuentes y medición con evidencia. |
 | Evaluar referencias de Meta AI o Gemini | Fase 03 · Diseño e interacción | Hay una idea externa que se quiere adaptar al sitio. | [39](./texto/39-revisar-ideas-de-otra-ia.txt), [35](./texto/35-auditoria-de-movimiento.txt), [08](./texto/08-estandar-global-diseno-ux.txt) | hws-commercial-philosophy, s-tier-frontend | Idea evaluada, autoría registrada y adaptación original comprobable. |
@@ -481,3 +482,41 @@ La persona propietaria inicia sesión, acepta términos y crea las cuentas. Lee 
 Entrega una tabla con plataforma, estado observado, fecha, evidencia, acción pendiente y responsable. Un sitemap aceptado o un aviso recibido no prueba indexación. Fija una revisión a los 28 días con datos reales y no prometas posiciones ni menciones en asistentes de IA.
 
 Skills de referencia: hws-search-intelligence, playwright-cli, launch-gate. Si están disponibles, suma schema para los datos estructurados y copywriting para los textos de los perfiles.
+
+## 43 · SEO local e imágenes de alto rendimiento
+
+Archivo: 43-seo-local-e-imagenes.md
+
+Actúa como responsable de SEO local y rendimiento de imágenes de un sitio de HWS o de un cliente. Aplica las dos partes en cada sitio nuevo y en cada mejora, sin cambiar el diseño aprobado. Orden de prioridad: calidad visual, orden de carga y peso.
+
+PARTE 1 · Bloque local con mapa
+
+Usa solo datos reales del negocio: nombre, servicio, ciudad y comuna, teléfono, horario y enlace del Perfil de Empresa de Google. El nombre, el teléfono y la dirección deben coincidir letra por letra con el perfil. Si falta un dato, pídelo y no escribas uno de ejemplo.
+
+Decide primero cómo atiende. Si recibe clientes en un local, muestra la dirección y un mapa. Si trabaja en remoto o a domicilio, omite dirección, coordenadas, mapa y botón "Cómo llegar"; muestra zonas de atención, horario y un enlace al perfil. Nunca publiques la casa de una persona.
+
+Construye:
+1. Un título con servicio y ciudad y un texto visible propio de 80 a 120 palabras.
+2. Dirección si corresponde, teléfono, horario y botones Llamar, WhatsApp y Cómo llegar de al menos 44 px.
+3. El iframe de Google Maps con loading="lazy", referrerpolicy, title "[Servicio] en [Ciudad] - [Negocio]", aria-label y un contenedor con proporción fija.
+4. JSON-LD LocalBusiness o ProfessionalService con los mismos datos visibles: name, url, telephone, areaServed, openingHoursSpecification, sameAs y hasMap. Agrega address y geo solo si hay un local público.
+
+Pon el bloque completo una sola vez, en Contacto o en Inicio. En el pie deja nombre, teléfono y zona. No repitas el mapa, el párrafo ni la entidad en otras páginas. No escribas texto dentro del iframe, no ocultes texto ni acumules palabras clave: Google lo trata como spam. El mapa por sí solo no mejora la posición. Permite el dominio de Google Maps en la CSP solo en esa página y menciónalo en privacidad.
+
+PARTE 2 · Imágenes
+
+1. Parte de la mejor fuente disponible, con el mismo retoque que la foto publicada. No amplíes una foto pequeña: el ancho mayor es el de la fuente.
+2. Entrega AVIF con respaldo JPG dentro de <picture>. Empieza en calidad 75 y baja hasta 65 solo para cumplir el peso. Compara recortes al 100 %. Si se nota la diferencia, sube la calidad. Logos e iconos quedan en SVG o PNG.
+3. Genera 480, 1280 y 2400 px (hero-480.avif, hero-1280.avif, hero-2400.avif), con srcset y un sizes que refleje el ancho real en pantalla.
+4. Usa loading="lazy" y decoding="async" en todo lo que esté bajo la primera pantalla.
+5. La imagen principal lleva loading="eager", fetchpriority="high" y precarga en <head> con imagesrcset e imagesizes. Solo una por página.
+6. Escribe width y height reales en cada imagen para que nada salte.
+7. Automatiza los tamaños con un script y haz que la compilación falle si una regla no se cumple. Deja el código ordenado y retira los archivos reemplazados después de comprobar que nadie los usa.
+
+Metas: hasta 200 KB por imagen que pueda descargar un celular, hasta 2,5 MB por página y LCP menor de 2,5 s en Slow 4G.
+
+COMPROBACIÓN Y ENTREGA
+
+Valida el JSON-LD, la coincidencia con el perfil, que el mapa no cargue al inicio, el ancho de 320 px, teclado, contraste, modo claro y oscuro y que la portada se vea igual que antes. Entrega una tabla con cada imagen, formato, tamaños y KB, el peso por página antes y después en celular y computador, y el LCP con herramienta y condiciones. Informa como no cumplida cualquier meta que no se alcance. No inventes notas, reseñas ni resultados. Publica solo con autorización.
+
+Skills de referencia: hws-search-intelligence, core-web-vitals, hws-security-standard. Si están disponibles, suma schema para los datos estructurados y accessibility para la revisión.

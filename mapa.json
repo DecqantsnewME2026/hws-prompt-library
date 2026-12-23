@@ -73,7 +73,8 @@
         "26",
         "27",
         "34",
-        "37"
+        "37",
+        "43"
       ],
       "skills": [
         "antislop",
@@ -300,6 +301,23 @@
         "review-animations"
       ],
       "verify": "Medición comparable y verificación móvil, teclado y movimiento reducido."
+    },
+    {
+      "id": "local-imagenes",
+      "title": "SEO local e imágenes de alto rendimiento",
+      "phase": "04",
+      "use_when": "Se construye o mejora un sitio con fotos o con atención por ciudad o zona.",
+      "prompts": [
+        "43",
+        "06",
+        "33"
+      ],
+      "skills": [
+        "hws-search-intelligence",
+        "core-web-vitals",
+        "hws-security-standard"
+      ],
+      "verify": "Datos iguales al perfil, calidad comparada al 100 % y peso y LCP medidos antes y después."
     },
     {
       "id": "seo",
@@ -907,6 +925,12 @@
       "title": "Presencia externa tras publicar",
       "text": "./texto/42-presencia-externa-tras-publicar.txt",
       "anchor": "./#prompt-42"
+    },
+    {
+      "id": "43",
+      "title": "SEO local e imágenes de alto rendimiento",
+      "text": "./texto/43-seo-local-e-imagenes.txt",
+      "anchor": "./#prompt-43"
     }
   ],
   "skill_catalog": [
