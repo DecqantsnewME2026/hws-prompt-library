@@ -13,7 +13,9 @@
       ],
       "skills": [
         "customer-panel",
-        "claude-council"
+        "claude-council",
+        "geo-seo-claude",
+        "se-ranking-skills"
       ]
     },
     {
@@ -108,7 +110,11 @@
         "trailofbits",
         "security-audit",
         "cybersecurity-skills",
-        "understand-anything"
+        "understand-anything",
+        "geo-seo-claude",
+        "claude-seo",
+        "se-ranking-skills",
+        "unlighthouse"
       ]
     },
     {
@@ -128,7 +134,9 @@
         "hws-website-protection",
         "launch-gate",
         "security-audit",
-        "cybersecurity-skills"
+        "cybersecurity-skills",
+        "claude-seo",
+        "unlighthouse"
       ]
     },
     {
@@ -142,7 +150,9 @@
       ],
       "skills": [
         "customer-panel",
-        "understand-anything"
+        "understand-anything",
+        "claude-seo",
+        "se-ranking-skills"
       ]
     }
   ],
@@ -1065,6 +1075,145 @@
         "02",
         "04"
       ]
+    },
+    {
+      "id": "geo-seo-claude",
+      "name": "GEO-SEO Claude",
+      "url": "https://github.com/zubair-trabzada/geo-seo-claude",
+      "commit": "989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c",
+      "license": "MIT",
+      "tools": "Claude Code",
+      "use": "Auditoría GEO y citabilidad en buscadores con IA. Instalada. Su comando geo-update baja cambios sin fijar versión.",
+      "phases": [
+        "01",
+        "05"
+      ],
+      "area": "seo"
+    },
+    {
+      "id": "claude-seo",
+      "name": "Claude SEO",
+      "url": "https://github.com/AgriciDaniel/claude-seo",
+      "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+      "license": "MIT",
+      "tools": "Claude Code",
+      "use": "Auditoría SEO técnica, contenido, schema, local y GEO. Instalada como plugin.",
+      "phases": [
+        "05",
+        "06",
+        "07"
+      ],
+      "area": "seo"
+    },
+    {
+      "id": "se-ranking-skills",
+      "name": "SE Ranking Skills",
+      "url": "https://github.com/seranking/seo-skills",
+      "commit": "a681ed55113e92449fc9328337c8e1ce13509cfa",
+      "license": "MIT",
+      "tools": "Claude Code",
+      "use": "Briefs, backlinks y visibilidad en IA. Instalada; necesita cuenta de SE Ranking (prueba de 14 días y luego de pago).",
+      "phases": [
+        "01",
+        "05",
+        "07"
+      ],
+      "area": "seo"
+    },
+    {
+      "id": "unlighthouse",
+      "name": "Unlighthouse",
+      "url": "https://github.com/harlan-zw/unlighthouse",
+      "commit": "8fca90283cd5dad8c763fe6d93e27112be91161f",
+      "license": "MIT",
+      "tools": "Línea de comandos",
+      "use": "Lighthouse sobre todo el sitio. Instalada: unlighthouse --site https://ejemplo.cl",
+      "phases": [
+        "05",
+        "06"
+      ],
+      "area": "seo"
+    },
+    {
+      "id": "open-seo",
+      "name": "Open SEO",
+      "url": "https://github.com/every-app/open-seo",
+      "commit": "0c8af8d291f42416aa86535eaf107b08538eaae0",
+      "license": "MIT",
+      "tools": "Aplicación propia",
+      "use": "Alternativa abierta a Ahrefs y Semrush. No instalada: requiere alojarla y datos de pago.",
+      "phases": [
+        "01",
+        "07"
+      ],
+      "area": "seo"
+    },
+    {
+      "id": "serpbear",
+      "name": "SerpBear",
+      "url": "https://github.com/towfiqi/serpbear",
+      "commit": "414ec8e441b1ae794ea7738c9e4c533a7c5e5dbc",
+      "license": "MIT",
+      "tools": "Aplicación propia",
+      "use": "Seguimiento de posiciones en Google. No instalada: requiere alojarla y un proveedor de resultados.",
+      "phases": [
+        "07"
+      ],
+      "area": "seo"
+    },
+    {
+      "id": "dataforseo-mcp",
+      "name": "DataForSEO MCP",
+      "url": "https://github.com/dataforseo/mcp-server-typescript",
+      "commit": "43778f934f77e572853f034de825e0051d371fe0",
+      "license": "Apache-2.0",
+      "tools": "MCP",
+      "use": "Resultados de búsqueda y backlinks en vivo. No configurada: cuenta de pago.",
+      "phases": [
+        "01",
+        "07"
+      ],
+      "area": "seo"
+    },
+    {
+      "id": "mcp-gsc",
+      "name": "MCP GSC",
+      "url": "https://github.com/AminForou/mcp-gsc",
+      "commit": "c14acf58e8e6cf7b825995ede92f95533864e50c",
+      "license": "MIT",
+      "tools": "MCP",
+      "use": "Search Console dentro de Claude. No configurada: necesita credenciales de Google del cliente.",
+      "phases": [
+        "07"
+      ],
+      "area": "seo"
+    },
+    {
+      "id": "firecrawl-mcp",
+      "name": "Firecrawl MCP",
+      "url": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "commit": "ac93a3c8ed17a3ff4f7f8513abdfebd6ae6a6606",
+      "license": "MIT",
+      "tools": "MCP",
+      "use": "Rastreo de sitios completos. No configurada: necesita clave de API.",
+      "phases": [
+        "01",
+        "05"
+      ],
+      "area": "seo"
+    },
+    {
+      "id": "seo-geo-aeo-skill",
+      "name": "SEO-GEO-AEO Skill",
+      "url": "https://github.com/SNLabat/SEO-GEO-AEO-Skill",
+      "commit": "a2c8769b85813912b2b01cd12c3484f061b439fc",
+      "license": "Sin licencia declarada",
+      "tools": "Claude Code",
+      "use": "Informes SEO, GEO y AEO. No instalada: el repositorio no declara licencia.",
+      "phases": [
+        "05"
+      ],
+      "area": "seo"
     }
   ]
 }

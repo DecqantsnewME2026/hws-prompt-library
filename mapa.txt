@@ -35,13 +35,13 @@ Protocolos HWS propios (hws-*, launch-gate) se usan sin enlace público. Las dem
 
 | Fase | Skills |
 |---|---|
-| 01 · Estrategia y alcance | customer-panel, claude-council |
+| 01 · Estrategia y alcance | customer-panel, claude-council, geo-seo-claude, se-ranking-skills |
 | 02 · Arquitectura y riesgo | hws-security-standard, claude-council, understand-anything, openai-security |
 | 03 · Diseño e interacción | antislop, unslop, claude-council |
 | 04 · Desarrollo y conversión | antislop, understand-anything, openai-security, codex-plugin-cc |
-| 05 · QA y búsqueda | hws-security-standard, hws-search-intelligence, antislop, codex-plugin-cc, trailofbits, security-audit, cybersecurity-skills, understand-anything |
-| 06 · Producción | hws-security-standard, hws-production-readiness, hws-website-protection, launch-gate, security-audit, cybersecurity-skills |
-| 07 · Postventa | customer-panel, understand-anything |
+| 05 · QA y búsqueda | hws-security-standard, hws-search-intelligence, antislop, codex-plugin-cc, trailofbits, security-audit, cybersecurity-skills, understand-anything, geo-seo-claude, claude-seo, se-ranking-skills, unlighthouse |
+| 06 · Producción | hws-security-standard, hws-production-readiness, hws-website-protection, launch-gate, security-audit, cybersecurity-skills, claude-seo, unlighthouse |
+| 07 · Postventa | customer-panel, understand-anything, claude-seo, se-ranking-skills |
 
 ### Fuentes
 
@@ -55,6 +55,19 @@ Protocolos HWS propios (hws-*, launch-gate) se usan sin enlace público. Las dem
 - [Auditoría de seguridad](https://github.com/cloudflare/security-audit-skill) (MIT; Claude Code y Codex): Revisión de seguridad del código.
 - [Revisión de cambios y CVSS](https://github.com/trailofbits/skills) (CC BY-SA 4.0; Claude Code y Codex): differential-review, cvss-scoring y agentic-actions-auditor.
 - [Modelo de amenazas y buenas prácticas](https://github.com/openai/skills) (Apache-2.0; Claude Code y Codex): security-threat-model y security-best-practices.
+
+### SEO, GEO y AEO
+
+- [GEO-SEO Claude](https://github.com/zubair-trabzada/geo-seo-claude) (MIT; Claude Code; commit 989cae01): Auditoría GEO y citabilidad en buscadores con IA. Instalada. Su comando geo-update baja cambios sin fijar versión.
+- [Claude SEO](https://github.com/AgriciDaniel/claude-seo) (MIT; Claude Code; commit f599db7b): Auditoría SEO técnica, contenido, schema, local y GEO. Instalada como plugin.
+- [SE Ranking Skills](https://github.com/seranking/seo-skills) (MIT; Claude Code; commit a681ed55): Briefs, backlinks y visibilidad en IA. Instalada; necesita cuenta de SE Ranking (prueba de 14 días y luego de pago).
+- [Unlighthouse](https://github.com/harlan-zw/unlighthouse) (MIT; Línea de comandos; commit 8fca9028): Lighthouse sobre todo el sitio. Instalada: unlighthouse --site https://ejemplo.cl
+- [Open SEO](https://github.com/every-app/open-seo) (MIT; Aplicación propia; commit 0c8af8d2): Alternativa abierta a Ahrefs y Semrush. No instalada: requiere alojarla y datos de pago.
+- [SerpBear](https://github.com/towfiqi/serpbear) (MIT; Aplicación propia; commit 414ec8e4): Seguimiento de posiciones en Google. No instalada: requiere alojarla y un proveedor de resultados.
+- [DataForSEO MCP](https://github.com/dataforseo/mcp-server-typescript) (Apache-2.0; MCP; commit 43778f93): Resultados de búsqueda y backlinks en vivo. No configurada: cuenta de pago.
+- [MCP GSC](https://github.com/AminForou/mcp-gsc) (MIT; MCP; commit c14acf58): Search Console dentro de Claude. No configurada: necesita credenciales de Google del cliente.
+- [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) (MIT; MCP; commit ac93a3c8): Rastreo de sitios completos. No configurada: necesita clave de API.
+- [SEO-GEO-AEO Skill](https://github.com/SNLabat/SEO-GEO-AEO-Skill) (Sin licencia declarada; Claude Code; commit a2c8769b): Informes SEO, GEO y AEO. No instalada: el repositorio no declara licencia.
 
 ## Prioridades de QA
 
