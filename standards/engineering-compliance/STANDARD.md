@@ -10,7 +10,8 @@ Este estándar ordena y registra. No reemplaza lo que ya funciona.
 | Control de salida a producción y puntaje | [Prompt 09](../../texto/09-produccion-y-seguridad.txt) y skill `hws-production-readiness` |
 | Diseño y experiencia | [Prompt 08, estándar global de diseño](../../texto/08-estandar-global-diseno-ux.txt) |
 | Coste y profundidad del trabajo | Skill `modo-stark` |
-| Pruebas externas de seguridad | Skill `hws-security-standard` |
+| Controles de seguridad, pruebas externas e informe | [Skill hws-security-standard](../../skills/hws-security-standard/SKILL.md) |
+| Anti clonación, política de rastreadores y abuso de costos | [Skill hws-website-protection](../../skills/hws-website-protection/SKILL.md) |
 
 Si dos reglas chocan, mandan los documentos del proyecto, después las reglas globales de HWS y después este estándar. Ninguna autoriza por sí sola a publicar, gastar, enviar mensajes o cambiar un diseño aprobado.
 
