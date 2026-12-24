@@ -20,6 +20,10 @@ Estrategia comercial primero. Sigue las fases en orden y selecciona los prompts 
 - Turismo y alojamiento: Información verificable, disponibilidad y reserva. [26](./texto/26-hws.txt), [22](./texto/22-hws.txt)
 - Apps y plataformas web: Roles, seguridad, pruebas y salida a producción. [23](./texto/23-hws.txt), [19](./texto/19-hws.txt), [09](./texto/09-produccion-y-seguridad.txt)
 
+## Estándar de ingeniería y cumplimiento
+
+[Estándar HWS 1.0.0](./standards/engineering-compliance/README.md): 65 controles propios con referencia a 15 normas ISO, por perfil y por etapa. Carga solo los checklists del cambio. No acredita certificación ISO.
+
 ## Cómo elegir una combinación
 
 1. Identifica la fase actual, la industria y el flujo prioritario con la documentación del proyecto.

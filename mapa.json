@@ -1215,5 +1215,23 @@
       ],
       "area": "seo"
     }
+  ],
+  "standards": [
+    {
+      "id": "engineering-compliance",
+      "title": "Estándar de ingeniería y cumplimiento",
+      "version": "1.0.0",
+      "url": "./standards/engineering-compliance/README.md",
+      "use": "Elige un perfil, carga solo los checklists del cambio y registra evidencias en el proyecto. No acredita certificación ISO.",
+      "phases": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ]
+    }
   ]
 }
