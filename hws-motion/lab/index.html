@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>HWS Motion Lab (interno)</title>
+<link rel="stylesheet" href="../hws-motion.css">
+<link rel="stylesheet" href="lab.css">
+</head>
+<body>
+<header>
+  <h1>HWS Motion Lab</h1>
+  <p>Uso interno. Cada módulo funciona con el plan, el rubro y la intensidad que elijas.</p>
+  <form id="ajustes">
+    <label>Plan <select name="plan"><option value="esencial">Esencial</option><option value="profesional">Profesional</option><option value="signature" selected>Signature (Superior en el sitio)</option></select></label>
+    <label>Rubro <select name="industria"></select></label>
+    <label>Intensidad <input name="intensidad" type="range" min="0" max="1" step=".1" value="1"></label>
+    <label class="casilla"><input name="quieto" type="checkbox"> Movimiento reducido</label>
+  </form>
+  <p id="estado" role="status"></p>
+</header>
+<main id="modulos"></main>
+<script type="module" src="lab.mjs"></script>
+</body>
+</html>

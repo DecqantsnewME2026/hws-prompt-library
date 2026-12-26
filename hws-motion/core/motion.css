@@ -1,0 +1,51 @@
+/* HWS Global Motion & Interaction Standard V3. Variables y Foundation Motion (Esencial).
+   Sin JavaScript todo queda en su estado final. El movimiento solo corre con [data-hm-mov="si"]. */
+:where(:root, [data-hm-mov]) {
+  --hm-tinta: #24211d;
+  --hm-papel: #fffefa;
+  --hm-linea: #857c6d;
+  --hm-suave: #ece6d9;
+  --hm-acento: #24211d;
+  --hm-sobre-acento: #ffffff;
+  --hm-exito: #1a7f37;
+  --hm-peligro: #b42318;
+  --hm-sobre-exito: #ffffff;
+  --hm-sobre-peligro: #ffffff;
+  --hm-radio: .5rem;
+  --hm-ritmo: 1;
+  --hm-intensidad: 1;
+  --hm-corta: calc(160ms * var(--hm-ritmo));
+  --hm-media: calc(260ms * var(--hm-ritmo));
+  --hm-larga: calc(320ms * var(--hm-ritmo));
+  --hm-salida: cubic-bezier(.2, .8, .2, 1);
+  --hm-resorte: linear(0, .085, .27, .485, .686, .852, .969, 1.041, 1.077, 1.087, 1.08, 1.063, 1.045, 1.027, 1.013, 1.003, .996, .993, .992, .993, 1);
+  --hm-asiento: linear(0, .101, .288, .474, .624, .741, .825, .883, .923, .95, .968, .979, .987, .991, 1);
+}
+
+/* Respuesta inmediata: el control acusa el toque antes de que termine el trabajo. */
+.hm-boton {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  min-height: 2.75rem;
+  padding: .55rem 1.1rem;
+  border: 1.5px solid var(--hm-acento);
+  border-radius: var(--hm-radio);
+  background: var(--hm-acento);
+  color: var(--hm-sobre-acento);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.hm-boton--linea { background: transparent; color: var(--hm-tinta); border-color: currentColor; }
+.hm-boton--peligro { background: transparent; color: var(--hm-peligro); border-color: currentColor; }
+.hm-boton:is(:disabled, [aria-disabled="true"]) { cursor: not-allowed; }
+:where([class*="hm-"], [data-hm] *):focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (hover: hover) { .hm-boton:not([aria-disabled="true"]):hover { text-decoration: underline; text-underline-offset: .2em; } }
+[data-hm-mov="si"] .hm-boton { transition: scale var(--hm-corta) var(--hm-salida); }
+[data-hm-mov="si"] .hm-boton:not(:disabled, [aria-disabled="true"]):active { scale: .97; }
+
+.hm-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

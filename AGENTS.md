@@ -13,6 +13,10 @@ Aplica `standards/engineering-compliance/` a los proyectos de HWS:
 5. Usa HUMAN REVIEW para decisiones legales, contables, comerciales o del titular.
 6. No apruebes excepciones, no publiques y no afirmes que HWS o un sitio cumple o tiene certificación ISO.
 
+## Movimiento e interacción
+
+Para animar un sitio o sistema usa `hws-motion/` (V3). Lee primero su `README.md`: trae las seis preguntas previas, la matriz por plan y las listas de accesibilidad y rendimiento. No crees otra versión de un módulo que ya exista ahí. Las reglas de cada proyecto y sus portadas protegidas mandan sobre este sistema.
+
 ## Al editar este repositorio
 
 - `controls.json` es la fuente de los checklists. No los edites a mano.

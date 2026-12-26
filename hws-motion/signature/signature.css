@@ -1,0 +1,53 @@
+/* Signature Motion. */
+
+/* S01 Hold to Delete / Confirm */
+[data-hm~="mantener"] { overflow: clip; isolation: isolate; user-select: none; -webkit-touch-callout: none; }
+.hm-relleno { position: absolute; inset: 0; z-index: -1; background: currentColor; opacity: .2; scale: 0 1; transform-origin: left; pointer-events: none; }
+[data-hm-mov="si"] [data-hm-anima] .hm-relleno { transition: scale 200ms ease-out; }
+[data-hm-mov="si"] [data-hm-presionado] .hm-relleno { scale: 1; transition: scale 1000ms linear; }
+[data-hm-error] { outline: 2px dashed var(--hm-peligro); outline-offset: 2px; }
+.hm-dialogo { max-width: min(24rem, calc(100vw - 2rem)); padding: 1.25rem; border: 1px solid var(--hm-linea); border-radius: calc(var(--hm-radio) + .25rem); background: var(--hm-papel); color: var(--hm-tinta); }
+.hm-dialogo p { margin: 0 0 1rem; }
+.hm-dialogo .hm-boton { margin: 0 .5rem .5rem 0; }
+.hm-dialogo::backdrop { background: rgb(0 0 0 / .45); }
+.hm-retirado { display: none !important; }
+.hm-aviso { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin: 0; }
+
+/* S02 Button to Progress */
+.hm-progreso { overflow: clip; isolation: isolate; }
+.hm-barra { position: absolute; inset: auto 0 0; height: .25rem; background: currentColor; scale: 0 1; transform-origin: left; }
+[data-hm-fase="avance"] .hm-barra { scale: var(--hm-avance, 0) 1; }
+[data-hm-fase="cargando"] .hm-barra { scale: .35 1; }
+.hm-progreso[data-hm-fase="exito"] { background: var(--hm-exito); border-color: var(--hm-exito); color: var(--hm-sobre-exito); }
+.hm-progreso[data-hm-fase="falla"] { background: var(--hm-peligro); border-color: var(--hm-peligro); color: var(--hm-sobre-peligro); }
+[data-hm-mov="si"] .hm-progreso[data-hm-anima] { transition: background-color var(--hm-media), border-color var(--hm-media), scale var(--hm-corta) var(--hm-salida); }
+[data-hm-mov="si"] [data-hm-anima][data-hm-fase="avance"] .hm-barra { transition: scale 200ms ease-out; }
+[data-hm-mov="si"] [data-hm-anima][data-hm-fase="cargando"] .hm-barra { animation: hm-corre 1s ease-in-out infinite; }
+@keyframes hm-corre { from { translate: -35% 0; } to { translate: 100% 0; } }
+
+/* S03 Drag Tilt y S04 Elastic Pull */
+.hm-galeria { overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; }
+.hm-galeria > * { display: flex; gap: 1rem; width: max-content; margin: 0; padding: .75rem .25rem 1rem; list-style: none; }
+.hm-galeria > * > * { rotate: var(--hm-giro, 0deg); translate: 0 var(--hm-alza, 0); }
+@media (hover: hover) and (pointer: fine) { .hm-galeria { cursor: grab; } .hm-galeria[data-hm-arrastra] { cursor: grabbing; user-select: none; } }
+
+/* S05 Liquid Heart */
+[data-hm~="favorito"] { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: .4rem .8rem; border: 1.5px solid var(--hm-linea); border-radius: var(--hm-radio); background: var(--hm-papel); color: var(--hm-tinta); font: inherit; cursor: pointer; }
+.hm-ola { fill: var(--hm-favorito, var(--hm-peligro)); transform: translate(0, 25px); }
+[aria-pressed="true"] .hm-ola { transform: translate(12px, -3px); }
+[data-hm-mov="si"] [data-hm-anima] .hm-ola { transition: transform calc(480ms * var(--hm-ritmo)) cubic-bezier(.35, .1, .3, 1); }
+
+/* S06 Magnetic Button */
+.hm-iman { display: inline-block; translate: var(--hm-x, 0) var(--hm-y, 0); }
+
+/* S07 Diagrama que se dibuja */
+[data-hm-mov="si"] [data-hm~="trazo"][data-hm-anima] .hm-trazo { stroke-dasharray: 1; stroke-dashoffset: 1; }
+[data-hm-mov="si"] [data-hm~="trazo"][data-hm-anima][data-hm-visto] .hm-trazo { stroke-dashoffset: 0; transition: stroke-dashoffset 600ms ease-out calc(var(--hm-i) * 45ms); }
+
+/* S08 Shared Element Morphing */
+::view-transition-group(hm-elemento) { animation-duration: 340ms; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
+
+/* S11 Efecto de marca */
+.hm-rafaga { position: fixed; z-index: 999; pointer-events: none; }
+.hm-rafaga i { position: absolute; width: 8px; height: 8px; background: var(--hm-acento); }
+.hm-rafaga i:nth-child(3n) { background: var(--hm-exito); }

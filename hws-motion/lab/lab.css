@@ -1,0 +1,21 @@
+:root { color-scheme: light; --tinta: #24211d; --suave: #5e574d; }
+body { max-width: 70rem; margin: 0 auto; padding: 2rem 1rem 4rem; background: #f7f5ef; color: var(--tinta); font: 1rem/1.5 system-ui, sans-serif; }
+h1 { margin: 0; font: 400 clamp(2rem, 6vw, 3.25rem)/1.05 Georgia, serif; }
+form#ajustes { accent-color: var(--tinta); display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: end; margin-block: 1.5rem .75rem; }
+#ajustes label { display: grid; gap: .3rem; font-weight: 600; }
+#ajustes .casilla { display: flex; align-items: center; min-height: 2.75rem; }
+label:has(.hm-interruptor) { display: flex; align-items: center; gap: .6rem; }
+#ajustes :is(select, input[type="range"]) { min-height: 2.75rem; font: inherit; }
+main { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: 2rem 1.5rem; }
+article { display: grid; grid-template-rows: auto 1fr; gap: .75rem; min-width: 0; }
+.escena { display: grid; place-items: center; gap: .75rem; min-height: 13rem; padding: 1rem; border: 1px solid #d9d2c4; border-radius: .75rem; background: #fffefa; min-width: 0; }
+.escena > .hm-galeria { width: 100%; }
+article :is(h2, p) { margin: 0; }
+article h2 { font-size: 1.05rem; }
+article p { color: var(--suave); }
+.hm-galeria li, .cuadro { width: 9rem; height: 6rem; border-radius: .5rem; background: #c9b48c; }
+.hm-galeria li:nth-child(even) { background: #5f7a4c; }
+.molde { display: grid; gap: .5rem; align-content: center; width: 12rem; height: 4rem; }
+.molde .hm-hueso { height: 1rem; }
+.tela { position: relative; overflow: clip; width: 12rem; height: 9rem; }
+.tela img { position: absolute; inset: 0; width: 100%; height: 100%; }

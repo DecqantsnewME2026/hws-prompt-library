@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es-CL"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Prueba en navegador</title><link rel="stylesheet" href="../hws-motion.css"><link rel="stylesheet" href="../lab/lab.css"></head>
+<body><h1>Prueba en navegador</h1><pre id="salida" style="font-size:1.1rem">Corriendo</pre><main id="zona"></main>
+<script type="module">
+import { iniciar } from "../index.mjs";
+import { MUESTRAS } from "../lab/muestras.mjs";
+const zona = document.getElementById("zona"), salida = document.getElementById("salida"), w = (ms) => new Promise((r) => setTimeout(r, ms)), filas = [];
+const $ = (q) => zona.querySelector(q), ok = (n, v) => { filas.push(`${v ? "ok " : "MAL"} ${n}`); salida.textContent = filas.join("\n"); };
+let motor; const op = (id) => ({ ...motor.ajustes, anima: motor.anima(id) });
+for (const plan of ["signature", "esencial"]) {
+  zona.replaceChildren(...Object.values(MUESTRAS).map((m) => m(op)));
+  motor = await iniciar(zona, { plan });
+  const mueve = plan === "signature" && !matchMedia("(prefers-reduced-motion: reduce)").matches;
+  $("#t2").click(); ok(`${plan}: pestañas`, !$("#p2").hidden && $("#p1").hidden);
+  $("[popovertarget]").click(); await w(350); ok(`${plan}: menú y foco`, $("#m1").matches(":popover-open") && document.activeElement.textContent === "Editar"); $("#m1").hidePopover();
+  $(".hm-buscador button").click(); ok(`${plan}: buscador toma el foco`, document.activeElement.type === "search");
+  $("[data-hm=progreso]").click(); await w(900); ok(`${plan}: progreso`, $("[data-hm=progreso]").dataset.hmFase === "exito");
+  $("[data-hm=favorito]").click(); ok(`${plan}: favorito`, $("[data-hm=favorito]").getAttribute("aria-pressed") === "true");
+  const b = $("[data-hm=mantener]"); b.click(); ok(`${plan}: confirmación normal`, $(".hm-dialogo").open); $(".hm-dialogo").close();
+  b.dispatchEvent(new PointerEvent("pointerdown", { button: 0 })); await w(1450); b.dispatchEvent(new PointerEvent("pointerup"));
+  ok(`${plan}: mantener ${mueve ? "borra" : "no aplica"}`, (getComputedStyle($("#borrable")).display === "none") === mueve);
+  ok(`${plan}: marca de movimiento`, Boolean($("[data-hm-anima]")) === mueve);
+  motor.cerrar();
+}
+document.title = filas.some((f) => f.startsWith("MAL")) ? "CON FALLAS" : "TODO OK";
+</script></body></html>
