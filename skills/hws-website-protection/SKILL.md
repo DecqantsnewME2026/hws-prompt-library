@@ -1,6 +1,6 @@
 ---
 name: hws-website-protection
-description: HWS Soluciones standard for protecting a website against unauthorized cloning and reuse (digital fingerprints, canary identifiers, decoy endpoints, AI-crawler policy, IP notice, source hygiene). Use before deploying any HWS Soluciones website, or when the user asks to protect a site from copying, AI cloning or scraping.
+description: HWS Soluciones standard for protecting a website against unauthorized cloning and reuse (digital fingerprints, canary identifiers, decoy endpoints, AI-crawler policy, IP notice, source hygiene). Use before deploying any HWS Soluciones website, or when the user asks to protect a site from copying, AI cloning or scraping, or suspects that a site was copied or plagiarized.
 ---
 
 # HWS website protection
@@ -20,6 +20,8 @@ Every site HWS Soluciones builds is an HWS project. Who owns the IP depends on t
 |---|---|---|
 | fingerprints and private release record | `references/digital-fingerprints.md` | offer on every project |
 | source hygiene (secrets, maps, minify) | `references/deployment-checklist.md` | always |
+| source exposure check, copy and plagiarism comparison | `references/copy-detection.md` | exposure check always; comparison when a copy is suspected |
+| who can read and edit the code (accounts, staging, AI agents) | `references/access-control.md` | review on every project; changes need the owner |
 | IP notice and ownership | `references/intellectual-property.md` | offer on every project |
 | AI usage policy | `references/anti-ai-cloning.md` | offer on every project |
 | crawler restrictions | `references/crawler-policies.md` | owner decides |

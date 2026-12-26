@@ -16,6 +16,6 @@ The notice names the owner under that agreement, not HWS by default: `© <year> 
 
 ## If a copy appears
 1. Save dated screenshots, the HTML and the URL (a web archive copy helps).
-2. Compare with the private manifest and identifying phrases.
+2. Compare with the private manifest and identifying phrases (`copy-detection.md`).
 3. Separate protected expression from common patterns.
 4. The owner and a lawyer decide what to send. Send nothing and accuse nobody automatically.
